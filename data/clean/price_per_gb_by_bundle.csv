@@ -1,0 +1,79 @@
+operator,family,bundle,type,price_fcfa,validity_days,total_mb,fcfa_per_gb,night_only,suspect_price
+MTN,Classic,200F = 2Gb/00H-06H,one-off volume,200,1,2048,100,True,False
+MTN,Classic,10000F = 30Gb (1Gb/D),daily allowance,10000,30,30720,333,False,False
+MTN,Giga Surf 30D,1Gb/D for 30 days,daily allowance,10000,30,30720,333,False,False
+MTN,Giga Surf 15D,1Gb/D for 15 days,daily allowance,5250,15,15360,350,False,False
+MTN,Giga Surf 30D,2Gb/D for 30 days,daily allowance,21000,30,61440,350,False,False
+MTN,Giga Surf 15D,2Gb/D for 15 days,daily allowance,11250,15,30720,375,False,False
+MTN,Giga Surf 30D,3Gb/D for 30 days,daily allowance,34500,30,92160,383,False,False
+MTN,Giga Surf 7D,1Gb/D for 7 days,daily allowance,2700,7,7168,386,False,False
+MTN,Giga Surf 15D,3Gb/D for 15 days,daily allowance,17350,15,46080,386,False,False
+MTN,Giga Surf 3D,1Gb/D for 3 days,daily allowance,1200,3,3072,400,False,False
+MTN,Giga Surf 7D,2Gb/D for 7 days,daily allowance,5750,7,14336,411,False,False
+MTN,Giga Surf 30D,4Gb/D for 30 days,daily allowance,49500,30,122880,412,False,False
+MTN,Giga Surf 15D,4Gb/D for 15 days,daily allowance,25000,15,61440,417,False,False
+MTN,Giga Surf 7D,3Gb/D for 7 days,daily allowance,8800,7,21504,419,False,False
+MTN,Giga Surf 30D,5Gb/D for 30 days,daily allowance,63500,30,153600,423,False,False
+MTN,Giga Surf 3D,2Gb/D for 3 days,daily allowance,2550,3,6144,425,False,False
+MTN,Giga Surf 15D,600Mb/D for 15 days,daily allowance,3750,15,9000,427,False,False
+MTN,Giga Surf 30D,300Mb/D for 30 days,daily allowance,3750,30,9000,427,False,False
+MTN,Giga Surf 30D,600Mb/D for 30 days,daily allowance,7500,30,18000,427,False,False
+MTN,Giga Surf 7D,4Gb/D for 7 days,daily allowance,12000,7,28672,429,False,False
+MTN,Giga Surf 15D,5Gb/D for 15 days,daily allowance,32250,15,76800,430,False,False
+MTN,Giga Surf 15D,300Mb/D for 15 days,daily allowance,1900,15,4500,432,False,False
+MTN,Giga Surf 7D,5Gb/D for 7 days,daily allowance,15200,7,35840,434,False,False
+MTN,Giga Surf 3D,3Gb/D for 3 days,daily allowance,4000,3,9216,444,False,False
+MTN,Giga Surf 3D,4Gb/D for 3 days,daily allowance,5450,3,12288,454,False,False
+MTN,Giga Surf 3D,5Gb/D for 3 days,daily allowance,6900,3,15360,460,False,False
+MTN,Giga Surf 7D,300Mb/D for 7 days,daily allowance,950,7,2100,463,False,False
+MTN,Giga Surf 7D,600Mb/D for 7 days,daily allowance,1900,7,4200,463,False,False
+MTN,Classic,1000F = 2Gob24H,one-off volume,1000,1,2048,500,False,False
+MTN,Classic,40000F = 75Gb/30D,one-off volume,40000,30,76800,533,False,False
+MTN,Classic,25500F = 45Gb/30D,one-off volume,25500,30,46080,567,False,False
+MTN,Classic,32500F = 50Gb/30D,one-off volume,32500,30,51200,650,False,False
+MTN,Classic,600F = 800Mb/ 3D,one-off volume,600,3,800,768,False,False
+MTN,Classic,125F = 150Mb/24H,one-off volume,125,1,150,853,False,False
+MTN,Classic,500F = 600Mb/24H,one-off volume,500,1,600,853,False,False
+MTN,Classic,8000F = 9.2Gb/30D,one-off volume,8000,30,9421,870,False,False
+MTN,Classic,300F = 350Mb/ 3D,one-off volume,300,3,350,878,False,False
+MTN,Classic,19500F = 20Gb/30D,one-off volume,19500,30,20480,975,False,False
+MTN,Classic,3000F = 3Gb/7D,one-off volume,3000,7,3072,1000,False,False
+MTN,Classic,100F = 100Mb/24H,one-off volume,100,1,100,1024,False,False
+MTN,Classic,250F = 250Mb/24H,one-off volume,250,1,250,1024,False,False
+MTN,Classic,4000F = 3Gb/ 30D,one-off volume,4000,30,3072,1333,False,False
+MTN,Classic,1000F = 750Mb/7D,one-off volume,1000,7,750,1365,False,False
+MTN,Classic,2000F = 1.2Gb/ 30D,one-off volume,2000,30,1229,1667,False,False
+MTN,Classic,850F = 250Mb/ 30D,one-off volume,850,30,250,3482,False,False
+MTN,Classic,700F = 200Mb/7D,one-off volume,700,7,200,3584,False,False
+Orange,Giga Night,2 Go,one-off volume,200,1,2048,100,True,False
+Orange,Giga Data 30j,5 Go per day for 30 days,daily allowance,32250,30,153600,215,False,True
+Orange,Internet mois,1 Go Quotidien per day for 30 days,daily allowance,10000,30,30720,333,False,False
+Orange,Giga Data 30j,1 Go per day for 30 days,daily allowance,10000,30,30720,333,False,False
+Orange,Giga Data 15j,1 Go per day for 15 days,daily allowance,5250,15,15360,350,False,False
+Orange,Giga Data 30j,2 Go per day for 30 days,daily allowance,21500,30,61440,358,False,False
+Orange,Giga Data 15j,2 Go per day for 15 days,daily allowance,11250,15,30720,375,False,False
+Orange,Giga Data 7j,1 Go per day for 7 days,daily allowance,2650,7,7168,379,False,False
+Orange,Giga Data 30j,3 Go per day for 30 days,daily allowance,34450,30,92160,383,False,False
+Orange,Giga Data 3j,1 Go per day for 3 days,daily allowance,1200,3,3072,400,False,False
+Orange,Giga Data 7j,2 Go per day for 7 days,daily allowance,5600,7,14336,400,False,False
+Orange,Giga Data 15j,3 Go per day for 15 days,daily allowance,18000,15,46080,400,False,False
+Orange,Giga Data 30j,4 Go per day for 30 days,daily allowance,50400,30,122880,420,False,False
+Orange,Giga Data 3j,2 Go per day for 3 days,daily allowance,2550,3,6144,425,False,False
+Orange,Giga Data 7j,3 Go per day for 7 days,daily allowance,8950,7,21504,426,False,False
+Orange,Giga Data 15j,4 Go per day for 15 days,daily allowance,25800,15,61440,430,False,False
+Orange,Giga Data 15j,5 Go per day for 15 days,daily allowance,32250,15,76800,430,False,False
+Orange,Giga Data 7j,4 Go per day for 7 days,daily allowance,12300,7,28672,439,False,False
+Orange,Giga Data 7j,5 Go per day for 7 days,daily allowance,15400,7,35840,440,False,False
+Orange,Giga Data 3j,3 Go per day for 3 days,daily allowance,4050,3,9216,450,False,False
+Orange,Giga Data 3j,4 Go per day for 3 days,daily allowance,5400,3,12288,450,False,False
+Orange,Giga Data 3j,5 Go per day for 3 days,daily allowance,6750,3,15360,450,False,False
+Orange,Internet 24h,2 Go,one-off volume,1000,1,2048,500,False,False
+Orange,Internet mois,3 Go Nuit,one-off volume,2040,30,3072,680,True,False
+Orange,Internet 24h,600 Mo,one-off volume,500,1,600,853,False,False
+Orange,Internet mois,"9,2 Go",one-off volume,8000,30,9421,870,False,False
+Orange,Internet 24h,100 Mo,one-off volume,100,1,100,1024,False,False
+Orange,Internet 24h,250 Mo,one-off volume,250,1,250,1024,False,False
+Orange,Internet 3 jours,350 Mo,one-off volume,350,3,350,1024,False,False
+Orange,Internet 3 jours,500 Mo,one-off volume,500,3,500,1024,False,False
+Orange,Internet mois,3 Go,one-off volume,4000,30,3072,1333,False,False
+Orange,Internet mois,1200 Mo,one-off volume,2000,30,1200,1707,False,False

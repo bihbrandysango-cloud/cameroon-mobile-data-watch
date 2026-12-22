@@ -1,0 +1,716 @@
+date,operator,page,layout,bundle,total_mb,validity_days,volume_is_daily,night_only,price_fcfa,fcfa_per_gb
+2019-11-12,MTN,mtn_classic_2019,mtn_card,Mobile Surf day 45,45,1,False,False,45,1024
+2021-09-24,MTN,mtn_classic_2019,mtn_card,Mobile Surf day 45,45,1,False,False,45,1024
+2021-10-26,MTN,mtn_classic_2019,mtn_card,Mobile Surf day 45,45,1,False,False,45,1024
+2022-05-27,MTN,mtn_classic_2019,mtn_card,Mobile Surf day 45,45,1,False,False,45,1024
+2022-10-01,MTN,mtn_classic_2019,mtn_card,Mobile Surf day 45,45,1,False,False,45,1024
+2022-12-05,MTN,mtn_classic_2019,mtn_card,Mobile Surf day 45,45,1,False,False,45,1024
+2023-03-23,MTN,mtn_classic_2019,mtn_card,Mobile Surf day 45,45,1,False,False,45,1024
+2019-11-12,MTN,mtn_classic_2019,mtn_card,Mobile Surf day 50,50,1,False,False,50,1024
+2021-09-24,MTN,mtn_classic_2019,mtn_card,Mobile Surf day 50,50,1,False,False,50,1024
+2021-10-26,MTN,mtn_classic_2019,mtn_card,Mobile Surf day 50,50,1,False,False,50,1024
+2022-05-27,MTN,mtn_classic_2019,mtn_card,Mobile Surf day 50,50,1,False,False,50,1024
+2022-10-01,MTN,mtn_classic_2019,mtn_card,Mobile Surf day 50,50,1,False,False,50,1024
+2022-12-05,MTN,mtn_classic_2019,mtn_card,Mobile Surf day 50,50,1,False,False,50,1024
+2023-03-23,MTN,mtn_classic_2019,mtn_card,Mobile Surf day 50,50,1,False,False,50,1024
+2018-09-28,MTN,mtn_find_bundle_2018,mtn_fr,Mobile Surf Week 180,50,7,False,False,180,3686
+2019-05-18,MTN,mtn_find_bundle_2018,mtn_fr,Mobile Surf Week 180,50,7,False,False,180,3686
+2019-07-17,MTN,mtn_find_bundle_2018,mtn_fr,Mobile Surf Week 180,50,7,False,False,180,3686
+2019-09-22,MTN,mtn_find_bundle_2018,mtn_fr,Mobile Surf Week 180,50,7,False,False,180,3686
+2019-11-12,MTN,mtn_classic_2019,mtn_card,Mobile Surf Week 180,50,7,False,False,180,3686
+2021-09-24,MTN,mtn_classic_2019,mtn_card,Mobile Surf Week 180,50,7,False,False,180,3686
+2021-10-26,MTN,mtn_classic_2019,mtn_card,Mobile Surf Week 180,50,7,False,False,180,3686
+2022-05-27,MTN,mtn_classic_2019,mtn_card,Mobile Surf Week 180,50,7,False,False,180,3686
+2022-10-01,MTN,mtn_classic_2019,mtn_card,Mobile Surf Week 180,50,7,False,False,180,3686
+2022-12-05,MTN,mtn_classic_2019,mtn_card,Mobile Surf Week 180,50,7,False,False,180,3686
+2023-03-23,MTN,mtn_classic_2019,mtn_card,Mobile Surf Week 180,50,7,False,False,180,3686
+2019-11-12,MTN,mtn_classic_2019,mtn_card,Mobile Surf day 100,100,1,False,False,100,1024
+2021-09-24,MTN,mtn_classic_2019,mtn_card,Mobile Surf day 100,100,1,False,False,100,1024
+2021-10-26,MTN,mtn_classic_2019,mtn_card,Mobile Surf day 100,100,1,False,False,100,1024
+2022-05-27,MTN,mtn_classic_2019,mtn_card,Mobile Surf day 100,100,1,False,False,100,1024
+2022-10-01,MTN,mtn_classic_2019,mtn_card,Mobile Surf day 100,100,1,False,False,100,1024
+2022-12-05,MTN,mtn_classic_2019,mtn_card,Mobile Surf day 100,100,1,False,False,100,1024
+2023-03-23,MTN,mtn_classic_2019,mtn_card,Mobile Surf day 100,100,1,False,False,100,1024
+2018-09-28,MTN,mtn_find_bundle_2018,mtn_fr,Mobile Surf Week 700,200,7,False,False,700,3584
+2019-05-18,MTN,mtn_find_bundle_2018,mtn_fr,Mobile Surf Week 700,200,7,False,False,700,3584
+2019-09-22,MTN,mtn_find_bundle_2018,mtn_fr,Mobile Surf Week 700,200,7,False,False,700,3584
+2019-11-12,MTN,mtn_classic_2019,mtn_card,Mobile Surf Week 700,200,7,False,False,700,3584
+2021-09-24,MTN,mtn_classic_2019,mtn_card,Mobile Surf Week 700,200,7,False,False,700,3584
+2021-10-26,MTN,mtn_classic_2019,mtn_card,Mobile Surf Week 700,200,7,False,False,700,3584
+2022-05-27,MTN,mtn_classic_2019,mtn_card,Mobile Surf Week 700,200,7,False,False,700,3584
+2022-10-01,MTN,mtn_classic_2019,mtn_card,Mobile Surf Week 700,200,7,False,False,700,3584
+2022-12-05,MTN,mtn_classic_2019,mtn_card,Mobile Surf Week 700,200,7,False,False,700,3584
+2023-03-23,MTN,mtn_classic_2019,mtn_card,Mobile Surf Week 700,200,7,False,False,700,3584
+2019-11-12,MTN,mtn_classic_2019,mtn_card,Mobile Surf days 250,250,1,False,False,250,1024
+2021-09-24,MTN,mtn_classic_2019,mtn_card,Mobile Surf days 250,250,1,False,False,250,1024
+2021-10-26,MTN,mtn_classic_2019,mtn_card,Mobile Surf days 250,250,1,False,False,250,1024
+2022-05-27,MTN,mtn_classic_2019,mtn_card,Mobile Surf days 250,250,1,False,False,250,1024
+2022-10-01,MTN,mtn_classic_2019,mtn_card,Mobile Surf days 250,250,1,False,False,250,1024
+2022-12-05,MTN,mtn_classic_2019,mtn_card,Mobile Surf days 250,250,1,False,False,250,1024
+2023-03-23,MTN,mtn_classic_2019,mtn_card,Mobile Surf days 250,250,1,False,False,250,1024
+2018-09-28,MTN,mtn_find_bundle_2018,mtn_fr,Mobile Surf Month 850,250,30,False,False,850,3482
+2019-05-18,MTN,mtn_find_bundle_2018,mtn_fr,Mobile Surf Month 850,250,30,False,False,850,3482
+2019-07-17,MTN,mtn_find_bundle_2018,mtn_fr,Mobile Surf Month 850,250,30,False,False,850,3482
+2019-09-22,MTN,mtn_find_bundle_2018,mtn_fr,Mobile Surf Month 850,250,30,False,False,850,3482
+2019-11-12,MTN,mtn_classic_2019,mtn_card,Mobile Surf Month 850,250,30,False,False,850,3482
+2021-09-24,MTN,mtn_classic_2019,mtn_card,Mobile Surf Month 850,250,30,False,False,850,3482
+2021-10-26,MTN,mtn_classic_2019,mtn_card,Mobile Surf Month 850,250,30,False,False,850,3482
+2022-05-27,MTN,mtn_classic_2019,mtn_card,Mobile Surf Month 850,250,30,False,False,850,3482
+2022-10-01,MTN,mtn_classic_2019,mtn_card,Mobile Surf Month 850,250,30,False,False,850,3482
+2022-12-05,MTN,mtn_classic_2019,mtn_card,Mobile Surf Month 850,250,30,False,False,850,3482
+2023-03-23,MTN,mtn_classic_2019,mtn_card,Mobile Surf Month 850,250,30,False,False,850,3482
+2019-11-12,MTN,mtn_classic_2019,mtn_card,Mobile Surf day 500,600,1,False,False,500,853
+2018-09-28,MTN,mtn_find_bundle_2018,mtn_fr,Mobile Surf Week 1000,750,7,False,False,1000,1365
+2019-05-18,MTN,mtn_find_bundle_2018,mtn_fr,Mobile Surf Week 1000,750,7,False,False,1000,1365
+2019-09-22,MTN,mtn_find_bundle_2018,mtn_fr,Mobile Surf Week 1000,750,7,False,False,1000,1365
+2019-11-12,MTN,mtn_classic_2019,mtn_card,Mobile Surf Week 1000,750,7,False,False,1000,1365
+2021-09-24,MTN,mtn_classic_2019,mtn_card,Mobile Surf Week 1000,750,7,False,False,1000,1365
+2021-10-26,MTN,mtn_classic_2019,mtn_card,Mobile Surf Week 1000,750,7,False,False,1000,1365
+2022-05-27,MTN,mtn_classic_2019,mtn_card,Mobile Surf Week 1000,750,7,False,False,1000,1365
+2022-10-01,MTN,mtn_classic_2019,mtn_card,Mobile Surf Week 1000,750,7,False,False,1000,1365
+2022-12-05,MTN,mtn_classic_2019,mtn_card,Mobile Surf Week 1000,750,7,False,False,1000,1365
+2023-03-23,MTN,mtn_classic_2019,mtn_card,Mobile Surf Week 1000,750,7,False,False,1000,1365
+2021-09-24,MTN,mtn_classic_2019,mtn_promo,Promo 1GB,1024,1,False,False,500,500
+2021-10-26,MTN,mtn_classic_2019,mtn_promo,Promo 1GB,1024,1,False,False,500,500
+2022-05-27,MTN,mtn_classic_2019,mtn_promo,Promo 1GB,1024,1,False,False,500,500
+2022-10-01,MTN,mtn_classic_2019,mtn_promo,Promo 1GB,1024,1,False,False,500,500
+2022-12-05,MTN,mtn_classic_2019,mtn_promo,Promo 1GB,1024,1,False,False,500,500
+2023-03-23,MTN,mtn_classic_2019,mtn_promo,Promo 1GB,1024,1,False,False,500,500
+2018-09-28,MTN,mtn_find_bundle_2018,mtn_fr,Mobile Surf Month 2000,1229,30,False,False,2000,1667
+2019-05-18,MTN,mtn_find_bundle_2018,mtn_fr,Mobile Surf Month 2000,1229,30,False,False,2000,1667
+2019-09-22,MTN,mtn_find_bundle_2018,mtn_fr,Mobile Surf Month 2000,1229,30,False,False,2000,1667
+2019-11-12,MTN,mtn_classic_2019,mtn_card,Mobile Surf Month 2000,1229,30,False,False,2000,1667
+2021-09-24,MTN,mtn_classic_2019,mtn_card,Mobile Surf Month 2000,1229,30,False,False,2000,1667
+2021-10-26,MTN,mtn_classic_2019,mtn_card,Mobile Surf Month 2000,1229,30,False,False,2000,1667
+2022-05-27,MTN,mtn_classic_2019,mtn_card,Mobile Surf Month 2000,1229,30,False,False,2000,1667
+2022-10-01,MTN,mtn_classic_2019,mtn_card,Mobile Surf Month 2000,1229,30,False,False,2000,1667
+2022-12-05,MTN,mtn_classic_2019,mtn_card,Mobile Surf Month 2000,1229,30,False,False,2000,1667
+2023-03-23,MTN,mtn_classic_2019,mtn_card,Mobile Surf Month 2000,1229,30,False,False,2000,1667
+2019-11-12,MTN,mtn_classic_2019,mtn_card,Mobile Surf day 1000,2048,1,False,False,1000,500
+2019-11-12,MTN,mtn_classic_2019,mtn_card,Mobile Surf Night,2048,1,False,True,200,100
+2021-09-24,MTN,mtn_classic_2019,mtn_card,Mobile Surf Night,2048,1,False,True,200,100
+2021-10-26,MTN,mtn_classic_2019,mtn_card,Mobile Surf Night,2048,1,False,True,200,100
+2022-05-27,MTN,mtn_classic_2019,mtn_card,Mobile Surf Night,2048,1,False,True,200,100
+2022-10-01,MTN,mtn_classic_2019,mtn_card,Mobile Surf Night,2048,1,False,True,200,100
+2022-12-05,MTN,mtn_classic_2019,mtn_card,Mobile Surf Night,2048,1,False,True,200,100
+2023-03-23,MTN,mtn_classic_2019,mtn_card,Mobile Surf Night,2048,1,False,True,200,100
+2021-09-24,MTN,mtn_classic_2019,mtn_promo,Promo 3GB,3072,1,False,False,1000,333
+2021-10-26,MTN,mtn_classic_2019,mtn_promo,Promo 3GB,3072,1,False,False,1000,333
+2022-05-27,MTN,mtn_classic_2019,mtn_promo,Promo 3GB,3072,1,False,False,1000,333
+2022-10-01,MTN,mtn_classic_2019,mtn_promo,Promo 3GB,3072,1,False,False,1000,333
+2022-12-05,MTN,mtn_classic_2019,mtn_promo,Promo 3GB,3072,1,False,False,1000,333
+2023-03-23,MTN,mtn_classic_2019,mtn_promo,Promo 3GB,3072,1,False,False,1000,333
+2018-09-28,MTN,mtn_find_bundle_2018,mtn_fr,Mobile Surf 3Days 1200,3072,3,False,False,1200,400
+2019-05-18,MTN,mtn_find_bundle_2018,mtn_fr,Mobile Surf 3Days 1200,3072,3,False,False,1200,400
+2019-07-17,MTN,mtn_find_bundle_2018,mtn_fr,Mobile Surf 3Days 1200,3072,3,False,False,1200,400
+2019-09-22,MTN,mtn_find_bundle_2018,mtn_fr,Mobile Surf 3Days 1200,3072,3,False,False,1200,400
+2019-11-12,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 3days 1200,3072,3,False,False,1200,400
+2020-11-09,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 3days 1200,3072,3,False,False,1200,400
+2021-09-24,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 3days 1200,3072,3,False,False,1200,400
+2021-10-26,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 3days 1200,3072,3,False,False,1200,400
+2022-01-31,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 3days 1200,3072,3,False,False,1200,400
+2022-05-27,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 3days 1200,3072,3,False,False,1200,400
+2022-09-28,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 3days 1200,3072,3,False,False,1200,400
+2023-01-31,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 3days 1200,3072,3,False,False,1200,400
+2018-09-28,MTN,mtn_find_bundle_2018,mtn_fr,Mobile Surf Week 3000,3072,7,False,False,3000,1000
+2019-05-18,MTN,mtn_find_bundle_2018,mtn_fr,Mobile Surf Week 3000,3072,7,False,False,3000,1000
+2019-09-22,MTN,mtn_find_bundle_2018,mtn_fr,Mobile Surf Week 3000,3072,7,False,False,3000,1000
+2019-11-12,MTN,mtn_classic_2019,mtn_card,Mobile Surf Week 3000,3072,7,False,False,3000,1000
+2018-09-28,MTN,mtn_find_bundle_2018,mtn_fr,Mobile Surf Month 4000,3072,30,False,False,4000,1333
+2019-05-18,MTN,mtn_find_bundle_2018,mtn_fr,Mobile Surf Month 4000,3072,30,False,False,4000,1333
+2019-09-22,MTN,mtn_find_bundle_2018,mtn_fr,Mobile Surf Month 4000,3072,30,False,False,4000,1333
+2019-11-12,MTN,mtn_classic_2019,mtn_card,Mobile Surf day 4000,3072,30,False,False,4000,1333
+2021-09-24,MTN,mtn_classic_2019,mtn_card,Mobile Surf day 4000,3072,30,False,False,4000,1333
+2021-10-26,MTN,mtn_classic_2019,mtn_card,Mobile Surf day 4000,3072,30,False,False,4000,1333
+2022-05-27,MTN,mtn_classic_2019,mtn_card,Mobile Surf day 4000,3072,30,False,False,4000,1333
+2022-10-01,MTN,mtn_classic_2019,mtn_card,Mobile Surf day 4000,3072,30,False,False,4000,1333
+2022-12-05,MTN,mtn_classic_2019,mtn_card,Mobile Surf day 4000,3072,30,False,False,4000,1333
+2023-03-23,MTN,mtn_classic_2019,mtn_card,Mobile Surf day 4000,3072,30,False,False,4000,1333
+2018-09-28,MTN,mtn_find_bundle_2018,mtn_fr,Mobile Surf 3Days 2550,6144,3,False,False,2550,425
+2019-05-18,MTN,mtn_find_bundle_2018,mtn_fr,Mobile Surf 3Days 2550,6144,3,False,False,2550,425
+2019-07-17,MTN,mtn_find_bundle_2018,mtn_fr,Mobile Surf 3Days 2550,6144,3,False,False,2550,425
+2019-09-22,MTN,mtn_find_bundle_2018,mtn_fr,Mobile Surf 3Days 2550,6144,3,False,False,2550,425
+2019-11-12,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 3days 2550,6144,3,False,False,2550,425
+2020-11-09,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 3days 2550,6144,3,False,False,2550,425
+2021-09-24,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 3days 2550,6144,3,False,False,2550,425
+2021-10-26,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 3days 2550,6144,3,False,False,2550,425
+2022-01-31,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 3days 2550,6144,3,False,False,2550,425
+2022-05-27,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 3days 2550,6144,3,False,False,2550,425
+2022-09-28,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 3days 2550,6144,3,False,False,2550,425
+2023-01-31,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 3days 2550,6144,3,False,False,2550,425
+2021-09-24,MTN,mtn_classic_2019,mtn_promo,Promo 6GB,6144,7,False,False,3000,500
+2021-10-26,MTN,mtn_classic_2019,mtn_promo,Promo 6GB,6144,7,False,False,3000,500
+2022-05-27,MTN,mtn_classic_2019,mtn_promo,Promo 6GB,6144,7,False,False,3000,500
+2022-10-01,MTN,mtn_classic_2019,mtn_promo,Promo 6GB,6144,7,False,False,3000,500
+2022-12-05,MTN,mtn_classic_2019,mtn_promo,Promo 6GB,6144,7,False,False,3000,500
+2023-03-23,MTN,mtn_classic_2019,mtn_promo,Promo 6GB,6144,7,False,False,3000,500
+2018-09-28,MTN,mtn_find_bundle_2018,mtn_fr,Mobile Surf 7Days 2700,7168,7,False,False,2700,386
+2019-05-18,MTN,mtn_find_bundle_2018,mtn_fr,Mobile Surf 7Days 2700,7168,7,False,False,2700,386
+2019-09-22,MTN,mtn_find_bundle_2018,mtn_fr,Mobile Surf 7Days 2700,7168,7,False,False,2700,386
+2019-11-12,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 7days 2700,7168,7,False,False,2700,386
+2020-11-09,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 7days 2700,7168,7,False,False,2700,386
+2021-09-24,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 7days 2700,7168,7,False,False,2700,386
+2021-10-26,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 7days 2700,7168,7,False,False,2700,386
+2022-01-31,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 7days 2700,7168,7,False,False,2700,386
+2022-05-27,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 7days 2700,7168,7,False,False,2700,386
+2022-09-28,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 7days 2700,7168,7,False,False,2700,386
+2023-01-31,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 7days 2700,7168,7,False,False,2700,386
+2018-09-28,MTN,mtn_find_bundle_2018,mtn_fr,Mobile Surf 3Days 4000,9216,3,False,False,4000,444
+2019-05-18,MTN,mtn_find_bundle_2018,mtn_fr,Mobile Surf 3Days 4000,9216,3,False,False,4000,444
+2019-07-17,MTN,mtn_find_bundle_2018,mtn_fr,Mobile Surf 3Days 4000,9216,3,False,False,4000,444
+2019-09-22,MTN,mtn_find_bundle_2018,mtn_fr,Mobile Surf 3Days 4000,9216,3,False,False,4000,444
+2019-11-12,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 3days 4000,9216,3,False,False,4000,444
+2020-11-09,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 3days 4000,9216,3,False,False,4000,444
+2021-09-24,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 3days 4000,9216,3,False,False,4000,444
+2021-10-26,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 3days 4000,9216,3,False,False,4000,444
+2022-01-31,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 3days 4000,9216,3,False,False,4000,444
+2022-05-27,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 3days 4000,9216,3,False,False,4000,444
+2022-09-28,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 3days 4000,9216,3,False,False,4000,444
+2023-01-31,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 3days 4000,9216,3,False,False,4000,444
+2018-09-28,MTN,mtn_find_bundle_2018,mtn_fr,Mobile Surf Month 8000,9421,30,False,False,8000,870
+2019-05-18,MTN,mtn_find_bundle_2018,mtn_fr,Mobile Surf Month 8000,9421,30,False,False,8000,870
+2019-09-22,MTN,mtn_find_bundle_2018,mtn_fr,Mobile Surf Month 8000,9421,30,False,False,8000,870
+2019-11-12,MTN,mtn_classic_2019,mtn_card,Mobile Surf days 8000,9421,30,False,False,8000,870
+2021-09-24,MTN,mtn_classic_2019,mtn_card,Mobile Surf days 8000,9421,30,False,False,8000,870
+2021-10-26,MTN,mtn_classic_2019,mtn_card,Mobile Surf days 8000,9421,30,False,False,8000,870
+2022-05-27,MTN,mtn_classic_2019,mtn_card,Mobile Surf days 8000,9421,30,False,False,8000,870
+2022-10-01,MTN,mtn_classic_2019,mtn_card,Mobile Surf days 8000,9421,30,False,False,8000,870
+2022-12-05,MTN,mtn_classic_2019,mtn_card,Mobile Surf days 8000,9421,30,False,False,8000,870
+2023-03-23,MTN,mtn_classic_2019,mtn_card,Mobile Surf days 8000,9421,30,False,False,8000,870
+2018-09-28,MTN,mtn_find_bundle_2018,mtn_fr,Mobile Surf 3Days 5450,12288,3,False,False,5450,454
+2019-05-18,MTN,mtn_find_bundle_2018,mtn_fr,Mobile Surf 3Days 5450,12288,3,False,False,5450,454
+2019-07-17,MTN,mtn_find_bundle_2018,mtn_fr,Mobile Surf 3Days 5450,12288,3,False,False,5450,454
+2019-09-22,MTN,mtn_find_bundle_2018,mtn_fr,Mobile Surf 3Days 5450,12288,3,False,False,5450,454
+2019-11-12,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 3days 5450,12288,3,False,False,5450,454
+2020-11-09,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 3days 5450,12288,3,False,False,5450,454
+2021-09-24,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 3days 5450,12288,3,False,False,5450,454
+2021-10-26,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 3days 5450,12288,3,False,False,5450,454
+2022-01-31,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 3days 5450,12288,3,False,False,5450,454
+2022-05-27,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 3days 5450,12288,3,False,False,5450,454
+2022-09-28,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 3days 5450,12288,3,False,False,5450,454
+2023-01-31,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 3days 5450,12288,3,False,False,5450,454
+2018-09-28,MTN,mtn_find_bundle_2018,mtn_fr,Mobile Surf 7Days 5750,14336,7,False,False,5750,411
+2019-05-18,MTN,mtn_find_bundle_2018,mtn_fr,Mobile Surf 7Days 5750,14336,7,False,False,5750,411
+2019-09-22,MTN,mtn_find_bundle_2018,mtn_fr,Mobile Surf 7Days 5750,14336,7,False,False,5750,411
+2019-11-12,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 7days 5750,14336,7,False,False,5750,411
+2020-11-09,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 7days 5750,14336,7,False,False,5750,411
+2021-09-24,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 7days 5750,14336,7,False,False,5750,411
+2021-10-26,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 7days 5750,14336,7,False,False,5750,411
+2022-01-31,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 7days 5750,14336,7,False,False,5750,411
+2022-05-27,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 7days 5750,14336,7,False,False,5750,411
+2022-09-28,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 7days 5750,14336,7,False,False,5750,411
+2023-01-31,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 7days 5750,14336,7,False,False,5750,411
+2018-09-28,MTN,mtn_find_bundle_2018,mtn_fr,Mobile Surf 3Days 6900,15360,3,False,False,6900,460
+2019-05-18,MTN,mtn_find_bundle_2018,mtn_fr,Mobile Surf 3Days 6900,15360,3,False,False,6900,460
+2019-07-17,MTN,mtn_find_bundle_2018,mtn_fr,Mobile Surf 3Days 6900,15360,3,False,False,6900,460
+2019-09-22,MTN,mtn_find_bundle_2018,mtn_fr,Mobile Surf 3Days 6900,15360,3,False,False,6900,460
+2019-11-12,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 3days 6900,15360,3,False,False,6900,460
+2020-11-09,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 3days 6900,15360,3,False,False,6900,460
+2021-09-24,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 3days 6900,15360,3,False,False,6900,460
+2021-10-26,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 3days 6900,15360,3,False,False,6900,460
+2022-01-31,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 3days 6900,15360,3,False,False,6900,460
+2022-05-27,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 3days 6900,15360,3,False,False,6900,460
+2022-09-28,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 3days 6900,15360,3,False,False,6900,460
+2023-01-31,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 3days 6900,15360,3,False,False,6900,460
+2018-09-28,MTN,mtn_find_bundle_2018,mtn_fr,Mobile Surf 15Days 5250,15360,15,False,False,5250,350
+2019-05-18,MTN,mtn_find_bundle_2018,mtn_fr,Mobile Surf 15Days 5250,15360,15,False,False,5250,350
+2019-07-17,MTN,mtn_find_bundle_2018,mtn_fr,Mobile Surf 15Days 5250,15360,15,False,False,5250,350
+2019-09-22,MTN,mtn_find_bundle_2018,mtn_fr,Mobile Surf 15Days 5250,15360,15,False,False,5250,350
+2018-09-28,MTN,mtn_find_bundle_2018,mtn_fr,Mobile Surf 7Days 8800,21504,7,False,False,8800,419
+2019-05-18,MTN,mtn_find_bundle_2018,mtn_fr,Mobile Surf 7Days 8800,21504,7,False,False,8800,419
+2019-09-22,MTN,mtn_find_bundle_2018,mtn_fr,Mobile Surf 7Days 8800,21504,7,False,False,8800,419
+2019-11-12,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 7days 8800,21504,7,False,False,8800,419
+2020-11-09,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 7days 8800,21504,7,False,False,8800,419
+2021-09-24,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 7days 8800,21504,7,False,False,8800,419
+2021-10-26,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 7days 8800,21504,7,False,False,8800,419
+2022-01-31,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 7days 8800,21504,7,False,False,8800,419
+2022-05-27,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 7days 8800,21504,7,False,False,8800,419
+2022-09-28,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 7days 8800,21504,7,False,False,8800,419
+2023-01-31,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 7days 8800,21504,7,False,False,8800,419
+2018-09-28,MTN,mtn_find_bundle_2018,mtn_fr,Mobile Surf 7Days 12000,28672,7,False,False,12000,429
+2019-05-18,MTN,mtn_find_bundle_2018,mtn_fr,Mobile Surf 7Days 12000,28672,7,False,False,12000,429
+2019-09-22,MTN,mtn_find_bundle_2018,mtn_fr,Mobile Surf 7Days 12000,28672,7,False,False,12000,429
+2019-11-12,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 7days 12000,28672,7,False,False,12000,429
+2020-11-09,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 7days 12000,28672,7,False,False,12000,429
+2021-09-24,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 7days 12000,28672,7,False,False,12000,429
+2021-10-26,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 7days 12000,28672,7,False,False,12000,429
+2022-01-31,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 7days 12000,28672,7,False,False,12000,429
+2022-05-27,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 7days 12000,28672,7,False,False,12000,429
+2022-09-28,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 7days 12000,28672,7,False,False,12000,429
+2023-01-31,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 7days 12000,28672,7,False,False,12000,429
+2018-09-28,MTN,mtn_find_bundle_2018,mtn_fr,Mobile Surf 15Days 11250,30720,15,False,False,11250,375
+2019-05-18,MTN,mtn_find_bundle_2018,mtn_fr,Mobile Surf 15Days 11250,30720,15,False,False,11250,375
+2019-07-17,MTN,mtn_find_bundle_2018,mtn_fr,Mobile Surf 15Days 11250,30720,15,False,False,11250,375
+2019-09-22,MTN,mtn_find_bundle_2018,mtn_fr,Mobile Surf 15Days 11250,30720,15,False,False,11250,375
+2018-09-28,MTN,mtn_find_bundle_2018,mtn_fr,Mobile Surf Month 10000,30720,30,False,False,10000,333
+2019-05-18,MTN,mtn_find_bundle_2018,mtn_fr,Mobile Surf Month 10000,30720,30,False,False,10000,333
+2019-09-22,MTN,mtn_find_bundle_2018,mtn_fr,Mobile Surf Month 10000,30720,30,False,False,10000,333
+2019-11-12,MTN,mtn_classic_2019,mtn_card,Mobile Surf day 10000,30720,30,False,False,10000,333
+2019-11-12,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 30days 10000,30720,30,False,False,10000,333
+2020-11-09,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 30days 10000,30720,30,False,False,10000,333
+2021-09-24,MTN,mtn_classic_2019,mtn_card,Mobile Surf day 10000,30720,30,False,False,10000,333
+2021-09-24,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 30days 10000,30720,30,False,False,10000,333
+2021-10-26,MTN,mtn_classic_2019,mtn_card,Mobile Surf day 10000,30720,30,False,False,10000,333
+2021-10-26,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 30days 10000,30720,30,False,False,10000,333
+2022-01-31,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 30days 10000,30720,30,False,False,10000,333
+2022-05-27,MTN,mtn_classic_2019,mtn_card,Mobile Surf day 10000,30720,30,False,False,10000,333
+2022-05-27,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 30days 10000,30720,30,False,False,10000,333
+2022-09-28,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 30days 10000,30720,30,False,False,10000,333
+2022-10-01,MTN,mtn_classic_2019,mtn_card,Mobile Surf day 10000,30720,30,False,False,10000,333
+2022-12-05,MTN,mtn_classic_2019,mtn_card,Mobile Surf day 10000,30720,30,False,False,10000,333
+2023-01-31,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 30days 10000,30720,30,False,False,10000,333
+2023-03-23,MTN,mtn_classic_2019,mtn_card,Mobile Surf day 10000,30720,30,False,False,10000,333
+2018-09-28,MTN,mtn_find_bundle_2018,mtn_fr,Mobile Surf 7Days 15200,35840,7,False,False,15200,434
+2019-05-18,MTN,mtn_find_bundle_2018,mtn_fr,Mobile Surf 7Days 15200,35840,7,False,False,15200,434
+2019-09-22,MTN,mtn_find_bundle_2018,mtn_fr,Mobile Surf 7Days 15200,35840,7,False,False,15200,434
+2019-11-12,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 7days 15200,35840,7,False,False,15200,434
+2020-11-09,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 7days 15200,35840,7,False,False,15200,434
+2021-09-24,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 7days 15200,35840,7,False,False,15200,434
+2021-10-26,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 7days 15200,35840,7,False,False,15200,434
+2022-01-31,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 7days 15200,35840,7,False,False,15200,434
+2022-05-27,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 7days 15200,35840,7,False,False,15200,434
+2022-09-28,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 7days 15200,35840,7,False,False,15200,434
+2023-01-31,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 7days 15200,35840,7,False,False,15200,434
+2018-09-28,MTN,mtn_find_bundle_2018,mtn_fr,Mobile Surf 15Days 17350,46080,15,False,False,17350,386
+2019-05-18,MTN,mtn_find_bundle_2018,mtn_fr,Mobile Surf 15Days 17350,46080,15,False,False,17350,386
+2019-07-17,MTN,mtn_find_bundle_2018,mtn_fr,Mobile Surf 15Days 17350,46080,15,False,False,17350,386
+2019-09-22,MTN,mtn_find_bundle_2018,mtn_fr,Mobile Surf 15Days 17350,46080,15,False,False,17350,386
+2019-11-12,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 15days 17350,46080,15,False,False,17350,386
+2020-11-09,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 15days 17350,46080,15,False,False,17350,386
+2021-09-24,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 15days 17350,46080,15,False,False,17350,386
+2021-10-26,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 15days 17350,46080,15,False,False,17350,386
+2022-01-31,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 15days 17350,46080,15,False,False,17350,386
+2022-05-27,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 15days 17350,46080,15,False,False,17350,386
+2022-09-28,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 15days 17350,46080,15,False,False,17350,386
+2023-01-31,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 15days 17350,46080,15,False,False,17350,386
+2018-09-28,MTN,mtn_find_bundle_2018,mtn_fr,Mobile Surf 15Days 25000,61440,15,False,False,25000,417
+2019-05-18,MTN,mtn_find_bundle_2018,mtn_fr,Mobile Surf 15Days 25000,61440,15,False,False,25000,417
+2019-07-17,MTN,mtn_find_bundle_2018,mtn_fr,Mobile Surf 15Days 25000,61440,15,False,False,25000,417
+2019-09-22,MTN,mtn_find_bundle_2018,mtn_fr,Mobile Surf 15Days 25000,61440,15,False,False,25000,417
+2019-11-12,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 15days 25000,61440,15,False,False,25000,417
+2020-11-09,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 15days 25000,61440,15,False,False,25000,417
+2021-09-24,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 15days 25000,61440,15,False,False,25000,417
+2021-10-26,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 15days 25000,61440,15,False,False,25000,417
+2022-01-31,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 15days 25000,61440,15,False,False,25000,417
+2022-05-27,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 15days 25000,61440,15,False,False,25000,417
+2022-09-28,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 15days 25000,61440,15,False,False,25000,417
+2023-01-31,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 15days 25000,61440,15,False,False,25000,417
+2018-09-28,MTN,mtn_find_bundle_2018,mtn_fr,Mobile Surf 30Days 21000,61440,30,False,False,21000,350
+2019-05-18,MTN,mtn_find_bundle_2018,mtn_fr,Mobile Surf 30Days 21000,61440,30,False,False,21000,350
+2019-09-22,MTN,mtn_find_bundle_2018,mtn_fr,Mobile Surf 30Days 21000,61440,30,False,False,21000,350
+2019-11-12,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 30days 21000,61440,30,False,False,21000,350
+2020-11-09,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 30days 21000,61440,30,False,False,21000,350
+2021-09-24,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 30days 21000,61440,30,False,False,21000,350
+2021-10-26,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 30days 21000,61440,30,False,False,21000,350
+2022-01-31,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 30days 21000,61440,30,False,False,21000,350
+2022-05-27,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 30days 21000,61440,30,False,False,21000,350
+2022-09-28,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 30days 21000,61440,30,False,False,21000,350
+2023-01-31,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 30days 21000,61440,30,False,False,21000,350
+2018-09-28,MTN,mtn_find_bundle_2018,mtn_fr,Mobile Surf 15Days 32250,76800,15,False,False,32250,430
+2019-05-18,MTN,mtn_find_bundle_2018,mtn_fr,Mobile Surf 15Days 32250,76800,15,False,False,32250,430
+2019-07-17,MTN,mtn_find_bundle_2018,mtn_fr,Mobile Surf 15Days 32250,76800,15,False,False,32250,430
+2019-09-22,MTN,mtn_find_bundle_2018,mtn_fr,Mobile Surf 15Days 32250,76800,15,False,False,32250,430
+2019-11-12,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 15days 32250,76800,15,False,False,32250,430
+2020-11-09,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 15days 32250,76800,15,False,False,32250,430
+2021-09-24,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 15days 32250,76800,15,False,False,32250,430
+2021-10-26,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 15days 32250,76800,15,False,False,32250,430
+2022-01-31,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 15days 32250,76800,15,False,False,32250,430
+2022-05-27,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 15days 32250,76800,15,False,False,32250,430
+2022-09-28,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 15days 32250,76800,15,False,False,32250,430
+2023-01-31,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 15days 32250,76800,15,False,False,32250,430
+2018-09-28,MTN,mtn_find_bundle_2018,mtn_fr,Mobile Surf Month 40000,76800,30,False,False,40000,533
+2019-05-18,MTN,mtn_find_bundle_2018,mtn_fr,Mobile Surf Month 40000,76800,30,False,False,40000,533
+2019-09-22,MTN,mtn_find_bundle_2018,mtn_fr,Mobile Surf Month 40000,76800,30,False,False,40000,533
+2019-11-12,MTN,mtn_classic_2019,mtn_card,Mobile Surf day 40000,76800,30,False,False,40000,533
+2021-09-24,MTN,mtn_classic_2019,mtn_card,Mobile Surf day 40000,76800,30,False,False,40000,533
+2021-10-26,MTN,mtn_classic_2019,mtn_card,Mobile Surf day 40000,76800,30,False,False,40000,533
+2022-05-27,MTN,mtn_classic_2019,mtn_card,Mobile Surf day 40000,76800,30,False,False,40000,533
+2022-10-01,MTN,mtn_classic_2019,mtn_card,Mobile Surf day 40000,76800,30,False,False,40000,533
+2022-12-05,MTN,mtn_classic_2019,mtn_card,Mobile Surf day 40000,76800,30,False,False,40000,533
+2023-03-23,MTN,mtn_classic_2019,mtn_card,Mobile Surf day 40000,76800,30,False,False,40000,533
+2018-09-28,MTN,mtn_find_bundle_2018,mtn_fr,Mobile Surf 30Days 34500,92160,30,False,False,34500,383
+2019-05-18,MTN,mtn_find_bundle_2018,mtn_fr,Mobile Surf 30Days 34500,92160,30,False,False,34500,383
+2019-09-22,MTN,mtn_find_bundle_2018,mtn_fr,Mobile Surf 30Days 34500,92160,30,False,False,34500,383
+2019-11-12,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 30days 34500,92160,30,False,False,34500,383
+2020-11-09,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 30days 34500,92160,30,False,False,34500,383
+2021-09-24,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 30days 34500,92160,30,False,False,34500,383
+2021-10-26,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 30days 34500,92160,30,False,False,34500,383
+2022-01-31,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 30days 34500,92160,30,False,False,34500,383
+2022-05-27,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 30days 34500,92160,30,False,False,34500,383
+2022-09-28,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 30days 34500,92160,30,False,False,34500,383
+2023-01-31,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 30days 34500,92160,30,False,False,34500,383
+2018-09-28,MTN,mtn_find_bundle_2018,mtn_fr,Mobile Surf 30Days 49500,122880,30,False,False,49500,412
+2019-05-18,MTN,mtn_find_bundle_2018,mtn_fr,Mobile Surf 30Days 49500,122880,30,False,False,49500,412
+2019-09-22,MTN,mtn_find_bundle_2018,mtn_fr,Mobile Surf 30Days 49500,122880,30,False,False,49500,412
+2019-11-12,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 30days 49500,122880,30,False,False,49500,412
+2020-11-09,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 30days 49500,122880,30,False,False,49500,412
+2021-09-24,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 30days 49500,122880,30,False,False,49500,412
+2021-10-26,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 30days 49500,122880,30,False,False,49500,412
+2022-01-31,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 30days 49500,122880,30,False,False,49500,412
+2022-05-27,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 30days 49500,122880,30,False,False,49500,412
+2022-09-28,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 30days 49500,122880,30,False,False,49500,412
+2023-01-31,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 30days 49500,122880,30,False,False,49500,412
+2018-09-28,MTN,mtn_find_bundle_2018,mtn_fr,Mobile Surf 30Days 63500,153600,30,False,False,63500,423
+2019-05-18,MTN,mtn_find_bundle_2018,mtn_fr,Mobile Surf 30Days 63500,153600,30,False,False,63500,423
+2019-09-22,MTN,mtn_find_bundle_2018,mtn_fr,Mobile Surf 30Days 63500,153600,30,False,False,63500,423
+2019-11-12,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 30days 63 500,153600,30,False,False,63500,423
+2020-11-09,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 30days 63 500,153600,30,False,False,63500,423
+2021-09-24,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 30days 63 500,153600,30,False,False,63500,423
+2021-10-26,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 30days 63 500,153600,30,False,False,63500,423
+2022-01-31,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 30days 63 500,153600,30,False,False,63500,423
+2022-05-27,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 30days 63 500,153600,30,False,False,63500,423
+2022-09-28,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 30days 63 500,153600,30,False,False,63500,423
+2023-01-31,MTN,mtn_giga_surf_2019,mtn_giga,Mobile Surf 30days 63 500,153600,30,False,False,63500,423
+2015-03-16,Orange,orange_forfaits_2015,orange_2015,Découverte,50,1,False,False,100,2048
+2015-07-15,Orange,orange_forfaits_2015,orange_2015,Découverte,50,1,False,False,100,2048
+2015-10-02,Orange,orange_forfaits_2015,orange_2015,forfait 3G decouverte,50,1,False,False,100,2048
+2022-10-01,Orange,orange_24h,orange_card,100 Mo,100,1,False,False,,
+2024-03-02,Orange,orange_24h,orange_card,100 Mo,100,1,False,False,,
+2024-07-16,Orange,orange_24h,orange_card,100 Mo,100,1,False,False,,
+2024-11-15,Orange,orange_24h,orange_card,100 Mo,100,1,False,False,,
+2025-02-15,Orange,orange_24h,orange_card,100 Mo,100,1,False,False,,
+2025-03-22,Orange,orange_24h,orange_card,100 Mo,100,1,False,False,,
+2025-06-12,Orange,orange_24h,orange_card,100 Mo,100,1,False,False,,
+2025-10-07,Orange,orange_24h,orange_card,100 Mo,100,1,False,False,,
+2026-01-20,Orange,orange_24h,orange_card,100 Mo,100,1,False,False,,
+2026-05-17,Orange,orange_24h,orange_card,100 Mo,100,1,False,False,,
+2015-03-16,Orange,orange_forfaits_2015,orange_2015,Semaine,120,7,False,False,1000,8533
+2015-07-15,Orange,orange_forfaits_2015,orange_2015,Semaine,120,7,False,False,1000,8533
+2015-10-02,Orange,orange_forfaits_2015,orange_2015,forfait 3G Semaine,120,7,False,False,1000,8533
+2015-03-16,Orange,orange_forfaits_2015,orange_2015,Jour,150,1,False,False,300,2048
+2015-07-15,Orange,orange_forfaits_2015,orange_2015,Jour,150,1,False,False,300,2048
+2015-10-02,Orange,orange_forfaits_2015,orange_2015,forfait 3G Jour,150,1,False,False,200,1365
+2015-10-02,Orange,orange_forfaits_2015,orange_2015,forfait 3G Jour +,250,1,False,False,300,1229
+2022-10-01,Orange,orange_24h,orange_card,250 Mo,250,1,False,False,,
+2024-03-02,Orange,orange_24h,orange_card,250 Mo,250,1,False,False,,
+2024-07-16,Orange,orange_24h,orange_card,250 Mo,250,1,False,False,,
+2024-11-15,Orange,orange_24h,orange_card,250 Mo,250,1,False,False,,
+2025-02-15,Orange,orange_24h,orange_card,250 Mo,250,1,False,False,,
+2025-03-22,Orange,orange_24h,orange_card,250 Mo,250,1,False,False,,
+2025-06-12,Orange,orange_24h,orange_card,250 Mo,250,1,False,False,,
+2025-10-07,Orange,orange_24h,orange_card,250 Mo,250,1,False,False,,
+2026-01-20,Orange,orange_24h,orange_card,250 Mo,250,1,False,False,,
+2026-05-17,Orange,orange_24h,orange_card,250 Mo,250,1,False,False,,
+2015-03-16,Orange,orange_forfaits_2015,orange_2015,Jour +,300,1,False,False,500,1707
+2015-07-15,Orange,orange_forfaits_2015,orange_2015,Jour +,300,1,False,False,500,1707
+2022-10-01,Orange,orange_3j,orange_card,350 Mo,350,3,False,False,,
+2024-03-02,Orange,orange_3j,orange_card,350 Mo,350,3,False,False,,
+2024-06-13,Orange,orange_3j,orange_card,350 Mo,350,3,False,False,,
+2024-10-09,Orange,orange_3j,orange_card,350 Mo,350,3,False,False,,
+2025-02-15,Orange,orange_3j,orange_card,350 Mo,350,3,False,False,,
+2025-06-12,Orange,orange_3j,orange_card,350 Mo,350,3,False,False,,
+2025-09-06,Orange,orange_3j,orange_card,350 Mo,350,3,False,False,,
+2026-01-20,Orange,orange_3j,orange_card,350 Mo,350,3,False,False,,
+2026-05-17,Orange,orange_3j,orange_card,350 Mo,350,3,False,False,,
+2015-03-16,Orange,orange_forfaits_2015,orange_2015,Semaine +,400,7,False,False,2000,5120
+2015-07-15,Orange,orange_forfaits_2015,orange_2015,Semaine +,400,7,False,False,2000,5120
+2015-10-02,Orange,orange_forfaits_2015,orange_2015,forfait 3G Jour ++,500,1,False,False,500,1024
+2022-10-01,Orange,orange_3j,orange_card,500 Mo,500,3,False,False,,
+2024-03-02,Orange,orange_3j,orange_card,500 Mo,500,3,False,False,,
+2024-06-13,Orange,orange_3j,orange_card,500 Mo,500,3,False,False,,
+2024-10-09,Orange,orange_3j,orange_card,500 Mo,500,3,False,False,,
+2025-02-15,Orange,orange_3j,orange_card,500 Mo,500,3,False,False,,
+2025-06-12,Orange,orange_3j,orange_card,500 Mo,500,3,False,False,,
+2025-09-06,Orange,orange_3j,orange_card,500 Mo,500,3,False,False,,
+2026-01-20,Orange,orange_3j,orange_card,500 Mo,500,3,False,False,,
+2026-05-17,Orange,orange_3j,orange_card,500 Mo,500,3,False,False,,
+2022-10-01,Orange,orange_24h,orange_card,600 Mo,600,1,False,False,,
+2024-03-02,Orange,orange_24h,orange_card,600 Mo,600,1,False,False,,
+2024-07-16,Orange,orange_24h,orange_card,600 Mo,600,1,False,False,,
+2024-11-15,Orange,orange_24h,orange_card,600 Mo,600,1,False,False,,
+2025-02-15,Orange,orange_24h,orange_card,600 Mo,600,1,False,False,,
+2025-03-22,Orange,orange_24h,orange_card,600 Mo,600,1,False,False,,
+2025-06-12,Orange,orange_24h,orange_card,600 Mo,600,1,False,False,,
+2025-10-07,Orange,orange_24h,orange_card,600 Mo,600,1,False,False,,
+2026-01-20,Orange,orange_24h,orange_card,600 Mo,600,1,False,False,,
+2026-05-17,Orange,orange_24h,orange_card,600 Mo,600,1,False,False,,
+2015-10-02,Orange,orange_forfaits_2015,orange_2015,forfait 3G Semaine Plus,600,7,False,False,2000,3413
+2015-03-16,Orange,orange_forfaits_2015,orange_2015,Mois,600,30,False,False,5000,8533
+2015-07-15,Orange,orange_forfaits_2015,orange_2015,Mois,600,30,False,False,5000,8533
+2022-10-01,Orange,orange_mois,orange_card,1200 Mo,1200,30,False,False,,
+2024-02-24,Orange,orange_mois,orange_card,1200 Mo,1200,30,False,False,,
+2024-04-16,Orange,orange_mois,orange_card,1200 Mo,1200,30,False,False,,
+2024-06-13,Orange,orange_mois,orange_card,1200 Mo,1200,30,False,False,,
+2025-01-14,Orange,orange_mois,orange_card,1200 Mo,1200,30,False,False,,
+2025-02-15,Orange,orange_mois,orange_card,1200 Mo,1200,30,False,False,,
+2025-06-12,Orange,orange_mois,orange_card,1200 Mo,1200,30,False,False,,
+2025-09-06,Orange,orange_mois,orange_card,1200 Mo,1200,30,False,False,,
+2026-02-14,Orange,orange_mois,orange_card,1200 Mo,1200,30,False,False,,
+2026-05-17,Orange,orange_mois,orange_card,1200 Mo,1200,30,False,False,,
+2015-03-16,Orange,orange_forfaits_2015,orange_2015,Mois +,1229,30,False,False,8000,6667
+2015-07-15,Orange,orange_forfaits_2015,orange_2015,Mois +,1229,30,False,False,8000,6667
+2015-10-02,Orange,orange_forfaits_2015,orange_2015,forfait 3G Mois,1536,30,False,False,4000,2667
+2022-01-28,Orange,orange_giga_night,orange_card,2 Go,2048,1,False,True,,
+2022-04-25,Orange,orange_giga_night,orange_card,2 Go,2048,1,False,True,,
+2022-05-27,Orange,orange_giga_night,orange_card,2 Go,2048,1,False,True,,
+2022-10-01,Orange,orange_giga_night,orange_card,2 Go,2048,1,False,True,,
+2022-10-01,Orange,orange_24h,orange_card,2Go,2048,1,False,False,,
+2023-01-21,Orange,orange_giga_night,orange_card,2 Go,2048,1,False,True,,
+2023-02-04,Orange,orange_giga_night,orange_card,2 Go,2048,1,False,True,,
+2023-05-30,Orange,orange_giga_night,orange_card,2 Go,2048,1,False,True,,
+2023-06-26,Orange,orange_giga_night,orange_card,2 Go,2048,1,False,True,,
+2023-09-08,Orange,orange_giga_night,orange_card,2 Go,2048,1,False,True,,
+2023-11-29,Orange,orange_giga_night,orange_card,2 Go,2048,1,False,True,,
+2024-03-02,Orange,orange_24h,orange_card,2Go,2048,1,False,False,,
+2024-05-23,Orange,orange_giga_night,orange_card,2 Go,2048,1,False,True,,
+2024-07-16,Orange,orange_24h,orange_card,2Go,2048,1,False,False,,
+2024-09-09,Orange,orange_giga_night,orange_card,2 Go,2048,1,False,True,,
+2024-11-15,Orange,orange_24h,orange_card,2Go,2048,1,False,False,,
+2025-01-14,Orange,orange_giga_night,orange_card,2 Go,2048,1,False,True,,
+2025-02-15,Orange,orange_24h,orange_card,2Go,2048,1,False,False,,
+2025-03-22,Orange,orange_24h,orange_card,2Go,2048,1,False,False,,
+2025-05-20,Orange,orange_giga_night,orange_card,2 Go,2048,1,False,True,,
+2025-06-12,Orange,orange_24h,orange_card,2Go,2048,1,False,False,,
+2025-08-07,Orange,orange_giga_night,orange_card,2 Go,2048,1,False,True,,
+2025-10-07,Orange,orange_24h,orange_card,2Go,2048,1,False,False,,
+2025-11-19,Orange,orange_giga_night,orange_card,2 Go,2048,1,False,True,,
+2026-01-20,Orange,orange_24h,orange_card,2Go,2048,1,False,False,,
+2026-03-08,Orange,orange_giga_night,orange_card,2 Go,2048,1,False,True,,
+2026-05-17,Orange,orange_24h,orange_card,2Go,2048,1,False,False,,
+2026-06-11,Orange,orange_giga_night,orange_card,2 Go,2048,1,False,True,,
+2015-03-16,Orange,orange_forfaits_2015,orange_2015,Intense,2048,30,False,False,10000,5000
+2015-07-15,Orange,orange_forfaits_2015,orange_2015,Intense,2048,30,False,False,10000,5000
+2022-10-01,Orange,orange_mois,orange_card,3 Go,3072,1,False,False,,
+2024-02-24,Orange,orange_mois,orange_card,3 Go,3072,1,False,False,,
+2024-04-16,Orange,orange_mois,orange_card,3 Go,3072,1,False,False,,
+2024-06-13,Orange,orange_mois,orange_card,3 Go,3072,1,False,False,,
+2025-01-14,Orange,orange_mois,orange_card,3 Go,3072,1,False,False,,
+2025-02-15,Orange,orange_mois,orange_card,3 Go,3072,1,False,False,,
+2025-06-12,Orange,orange_mois,orange_card,3 Go,3072,1,False,False,,
+2025-09-06,Orange,orange_mois,orange_card,3 Go,3072,1,False,False,,
+2026-02-14,Orange,orange_mois,orange_card,3 Go,3072,1,False,False,,
+2026-05-17,Orange,orange_mois,orange_card,3 Go,3072,1,False,False,,
+2022-07-07,Orange,orange_giga_3j,orange_giga,1Go per day,3072,3,True,False,,
+2024-03-02,Orange,orange_giga_3j,orange_giga,1Go per day,3072,3,True,False,,
+2024-06-18,Orange,orange_giga_3j,orange_giga,1Go per day,3072,3,True,False,,
+2024-09-10,Orange,orange_giga_3j,orange_giga,1Go per day,3072,3,True,False,,
+2025-01-14,Orange,orange_giga_3j,orange_giga,1Go per day,3072,3,True,False,,
+2025-02-15,Orange,orange_giga_3j,orange_giga,1Go per day,3072,3,True,False,,
+2025-04-17,Orange,orange_giga_3j,orange_giga,1Go per day,3072,3,True,False,,
+2025-09-06,Orange,orange_giga_3j,orange_giga,1Go per day,3072,3,True,False,,
+2025-12-12,Orange,orange_giga_3j,orange_giga,1Go per day,3072,3,True,False,,
+2026-05-17,Orange,orange_giga_3j,orange_giga,1Go per day,3072,3,True,False,,
+2015-10-02,Orange,orange_forfaits_2015,orange_2015,forfait 3G Mois night,3072,30,False,True,2000,667
+2022-10-01,Orange,orange_mois,orange_card,3 Go,3072,30,False,False,,
+2024-02-24,Orange,orange_mois,orange_card,3 Go,3072,30,False,False,,
+2024-04-16,Orange,orange_mois,orange_card,3 Go,3072,30,False,False,,
+2024-06-13,Orange,orange_mois,orange_card,3 Go,3072,30,False,False,,
+2025-01-14,Orange,orange_mois,orange_card,3 Go,3072,30,False,False,,
+2025-02-15,Orange,orange_mois,orange_card,3 Go,3072,30,False,False,,
+2025-06-12,Orange,orange_mois,orange_card,3 Go,3072,30,False,False,,
+2025-09-06,Orange,orange_mois,orange_card,3 Go,3072,30,False,False,,
+2026-02-14,Orange,orange_mois,orange_card,3 Go,3072,30,False,False,,
+2026-05-17,Orange,orange_mois,orange_card,3 Go,3072,30,False,False,,
+2015-10-02,Orange,orange_forfaits_2015,orange_2015,forfait 3G Mois Plus,4096,30,False,False,8000,2000
+2015-03-16,Orange,orange_forfaits_2015,orange_2015,Max,5120,30,False,False,25000,5000
+2015-07-15,Orange,orange_forfaits_2015,orange_2015,Max,5120,30,False,False,25000,5000
+2022-07-07,Orange,orange_giga_3j,orange_giga,2Go per day,6144,3,True,False,,
+2024-03-02,Orange,orange_giga_3j,orange_giga,2Go per day,6144,3,True,False,,
+2024-06-18,Orange,orange_giga_3j,orange_giga,2Go per day,6144,3,True,False,,
+2024-09-10,Orange,orange_giga_3j,orange_giga,2Go per day,6144,3,True,False,,
+2025-01-14,Orange,orange_giga_3j,orange_giga,2Go per day,6144,3,True,False,,
+2025-02-15,Orange,orange_giga_3j,orange_giga,2Go per day,6144,3,True,False,,
+2025-04-17,Orange,orange_giga_3j,orange_giga,2Go per day,6144,3,True,False,,
+2025-09-06,Orange,orange_giga_3j,orange_giga,2Go per day,6144,3,True,False,,
+2025-12-12,Orange,orange_giga_3j,orange_giga,2Go per day,6144,3,True,False,,
+2026-05-17,Orange,orange_giga_3j,orange_giga,2Go per day,6144,3,True,False,,
+2022-07-07,Orange,orange_giga_7j,orange_giga,1Go per day,7168,7,True,False,,
+2024-03-01,Orange,orange_giga_7j,orange_giga,1Go per day,7168,7,True,False,,
+2024-06-13,Orange,orange_giga_7j,orange_giga,1Go per day,7168,7,True,False,,
+2024-09-10,Orange,orange_giga_7j,orange_giga,1Go per day,7168,7,True,False,,
+2025-01-14,Orange,orange_giga_7j,orange_giga,1Go per day,7168,7,True,False,,
+2025-02-15,Orange,orange_giga_7j,orange_giga,1Go per day,7168,7,True,False,,
+2025-04-24,Orange,orange_giga_7j,orange_giga,1Go per day,7168,7,True,False,,
+2025-08-07,Orange,orange_giga_7j,orange_giga,1Go per day,7168,7,True,False,,
+2025-11-18,Orange,orange_giga_7j,orange_giga,1Go per day,7168,7,True,False,,
+2026-04-21,Orange,orange_giga_7j,orange_giga,1Go per day,7168,7,True,False,,
+2026-07-15,Orange,orange_giga_7j,orange_giga,1Go per day,7168,7,True,False,,
+2022-07-07,Orange,orange_giga_3j,orange_giga,3Go per day,9216,3,True,False,,
+2024-03-02,Orange,orange_giga_3j,orange_giga,3Go per day,9216,3,True,False,,
+2024-06-18,Orange,orange_giga_3j,orange_giga,3Go per day,9216,3,True,False,,
+2024-09-10,Orange,orange_giga_3j,orange_giga,3Go per day,9216,3,True,False,,
+2025-01-14,Orange,orange_giga_3j,orange_giga,3Go per day,9216,3,True,False,,
+2025-02-15,Orange,orange_giga_3j,orange_giga,3Go per day,9216,3,True,False,,
+2025-04-17,Orange,orange_giga_3j,orange_giga,3Go per day,9216,3,True,False,,
+2025-09-06,Orange,orange_giga_3j,orange_giga,3Go per day,9216,3,True,False,,
+2025-12-12,Orange,orange_giga_3j,orange_giga,3Go per day,9216,3,True,False,,
+2026-05-17,Orange,orange_giga_3j,orange_giga,3Go per day,9216,3,True,False,,
+2022-10-01,Orange,orange_mois,orange_card,9.2 Go,9421,30,False,False,,
+2024-02-24,Orange,orange_mois,orange_card,9.2 Go,9421,30,False,False,,
+2024-04-16,Orange,orange_mois,orange_card,9.2 Go,9421,30,False,False,,
+2024-06-13,Orange,orange_mois,orange_card,9.2 Go,9421,30,False,False,,
+2025-01-14,Orange,orange_mois,orange_card,9.2 Go,9421,30,False,False,,
+2025-02-15,Orange,orange_mois,orange_card,9.2 Go,9421,30,False,False,,
+2025-06-12,Orange,orange_mois,orange_card,9.2 Go,9421,30,False,False,,
+2025-09-06,Orange,orange_mois,orange_card,9.2 Go,9421,30,False,False,,
+2026-02-14,Orange,orange_mois,orange_card,9.2 Go,9421,30,False,False,,
+2026-05-17,Orange,orange_mois,orange_card,9.2 Go,9421,30,False,False,,
+2015-03-16,Orange,orange_forfaits_2015,orange_2015,Premium,10240,30,False,False,45000,4500
+2015-07-15,Orange,orange_forfaits_2015,orange_2015,Premium,10240,30,False,False,45000,4500
+2015-10-02,Orange,orange_forfaits_2015,orange_2015,forfait 3G Intense,10240,30,False,False,15000,1500
+2022-07-07,Orange,orange_giga_3j,orange_giga,4Go per day,12288,3,True,False,,
+2024-03-02,Orange,orange_giga_3j,orange_giga,4Go per day,12288,3,True,False,,
+2024-06-18,Orange,orange_giga_3j,orange_giga,4Go per day,12288,3,True,False,,
+2024-09-10,Orange,orange_giga_3j,orange_giga,4Go per day,12288,3,True,False,,
+2025-01-14,Orange,orange_giga_3j,orange_giga,4Go per day,12288,3,True,False,,
+2025-02-15,Orange,orange_giga_3j,orange_giga,4Go per day,12288,3,True,False,,
+2025-04-17,Orange,orange_giga_3j,orange_giga,4Go per day,12288,3,True,False,,
+2025-09-06,Orange,orange_giga_3j,orange_giga,4Go per day,12288,3,True,False,,
+2025-12-12,Orange,orange_giga_3j,orange_giga,4Go per day,12288,3,True,False,,
+2026-05-17,Orange,orange_giga_3j,orange_giga,4Go per day,12288,3,True,False,,
+2022-07-07,Orange,orange_giga_7j,orange_giga,2Go per day,14336,7,True,False,,
+2024-03-01,Orange,orange_giga_7j,orange_giga,2Go per day,14336,7,True,False,,
+2024-06-13,Orange,orange_giga_7j,orange_giga,2Go per day,14336,7,True,False,,
+2024-09-10,Orange,orange_giga_7j,orange_giga,2Go per day,14336,7,True,False,,
+2025-01-14,Orange,orange_giga_7j,orange_giga,2Go per day,14336,7,True,False,,
+2025-02-15,Orange,orange_giga_7j,orange_giga,2Go per day,14336,7,True,False,,
+2025-04-24,Orange,orange_giga_7j,orange_giga,2Go per day,14336,7,True,False,,
+2025-08-07,Orange,orange_giga_7j,orange_giga,2Go per day,14336,7,True,False,,
+2025-11-18,Orange,orange_giga_7j,orange_giga,2Go per day,14336,7,True,False,,
+2026-04-21,Orange,orange_giga_7j,orange_giga,2Go per day,14336,7,True,False,,
+2026-07-15,Orange,orange_giga_7j,orange_giga,2Go per day,14336,7,True,False,,
+2022-07-07,Orange,orange_giga_3j,orange_giga,5Go per day,15360,3,True,False,,
+2024-03-02,Orange,orange_giga_3j,orange_giga,5Go per day,15360,3,True,False,,
+2024-06-18,Orange,orange_giga_3j,orange_giga,5Go per day,15360,3,True,False,,
+2024-09-10,Orange,orange_giga_3j,orange_giga,5Go per day,15360,3,True,False,,
+2025-01-14,Orange,orange_giga_3j,orange_giga,5Go per day,15360,3,True,False,,
+2025-02-15,Orange,orange_giga_3j,orange_giga,5Go per day,15360,3,True,False,,
+2025-04-17,Orange,orange_giga_3j,orange_giga,5Go per day,15360,3,True,False,,
+2025-09-06,Orange,orange_giga_3j,orange_giga,5Go per day,15360,3,True,False,,
+2025-12-12,Orange,orange_giga_3j,orange_giga,5Go per day,15360,3,True,False,,
+2026-05-17,Orange,orange_giga_3j,orange_giga,5Go per day,15360,3,True,False,,
+2022-07-07,Orange,orange_giga_15j,orange_giga,1Go per day,15360,15,True,False,,
+2024-02-24,Orange,orange_giga_15j,orange_giga,1Go per day,15360,15,True,False,,
+2024-06-13,Orange,orange_giga_15j,orange_giga,1Go per day,15360,15,True,False,,
+2024-12-11,Orange,orange_giga_15j,orange_giga,1Go per day,15360,15,True,False,,
+2025-02-15,Orange,orange_giga_15j,orange_giga,1Go per day,15360,15,True,False,,
+2025-04-24,Orange,orange_giga_15j,orange_giga,1Go per day,15360,15,True,False,,
+2025-08-03,Orange,orange_giga_15j,orange_giga,1Go per day,15360,15,True,False,,
+2025-11-19,Orange,orange_giga_15j,orange_giga,1Go per day,15360,15,True,False,,
+2026-03-08,Orange,orange_giga_15j,orange_giga,1Go per day,15360,15,True,False,,
+2026-06-11,Orange,orange_giga_15j,orange_giga,1Go per day,15360,15,True,False,,
+2022-07-07,Orange,orange_giga_7j,orange_giga,3Go per day,21504,7,True,False,,
+2024-03-01,Orange,orange_giga_7j,orange_giga,3Go per day,21504,7,True,False,,
+2024-06-13,Orange,orange_giga_7j,orange_giga,3Go per day,21504,7,True,False,,
+2024-09-10,Orange,orange_giga_7j,orange_giga,3Go per day,21504,7,True,False,,
+2025-01-14,Orange,orange_giga_7j,orange_giga,3Go per day,21504,7,True,False,,
+2025-02-15,Orange,orange_giga_7j,orange_giga,3Go per day,21504,7,True,False,,
+2025-04-24,Orange,orange_giga_7j,orange_giga,3Go per day,21504,7,True,False,,
+2025-08-07,Orange,orange_giga_7j,orange_giga,3Go per day,21504,7,True,False,,
+2025-11-18,Orange,orange_giga_7j,orange_giga,3Go per day,21504,7,True,False,,
+2026-04-21,Orange,orange_giga_7j,orange_giga,3Go per day,21504,7,True,False,,
+2026-07-15,Orange,orange_giga_7j,orange_giga,3Go per day,21504,7,True,False,,
+2015-10-02,Orange,orange_forfaits_2015,orange_2015,forfait 3G Max,22528,30,False,False,30000,1364
+2022-07-07,Orange,orange_giga_7j,orange_giga,4Go per day,28672,7,True,False,,
+2024-03-01,Orange,orange_giga_7j,orange_giga,4Go per day,28672,7,True,False,,
+2024-06-13,Orange,orange_giga_7j,orange_giga,4Go per day,28672,7,True,False,,
+2024-09-10,Orange,orange_giga_7j,orange_giga,4Go per day,28672,7,True,False,,
+2025-01-14,Orange,orange_giga_7j,orange_giga,4Go per day,28672,7,True,False,,
+2025-02-15,Orange,orange_giga_7j,orange_giga,4Go per day,28672,7,True,False,,
+2025-04-24,Orange,orange_giga_7j,orange_giga,4Go per day,28672,7,True,False,,
+2025-08-07,Orange,orange_giga_7j,orange_giga,4Go per day,28672,7,True,False,,
+2025-11-18,Orange,orange_giga_7j,orange_giga,4Go per day,28672,7,True,False,,
+2026-04-21,Orange,orange_giga_7j,orange_giga,4Go per day,28672,7,True,False,,
+2026-07-15,Orange,orange_giga_7j,orange_giga,4Go per day,28672,7,True,False,,
+2022-07-07,Orange,orange_giga_15j,orange_giga,2Go per day,30720,15,True,False,,
+2024-02-24,Orange,orange_giga_15j,orange_giga,2Go per day,30720,15,True,False,,
+2024-06-13,Orange,orange_giga_15j,orange_giga,2Go per day,30720,15,True,False,,
+2024-12-11,Orange,orange_giga_15j,orange_giga,2Go per day,30720,15,True,False,,
+2025-02-15,Orange,orange_giga_15j,orange_giga,2Go per day,30720,15,True,False,,
+2025-04-24,Orange,orange_giga_15j,orange_giga,2Go per day,30720,15,True,False,,
+2025-08-03,Orange,orange_giga_15j,orange_giga,2Go per day,30720,15,True,False,,
+2025-11-19,Orange,orange_giga_15j,orange_giga,2Go per day,30720,15,True,False,,
+2026-03-08,Orange,orange_giga_15j,orange_giga,2Go per day,30720,15,True,False,,
+2026-06-11,Orange,orange_giga_15j,orange_giga,2Go per day,30720,15,True,False,,
+2022-07-07,Orange,orange_giga_30j,orange_giga,1Go per day,30720,30,True,False,,
+2024-03-01,Orange,orange_giga_30j,orange_giga,1Go per day,30720,30,True,False,,
+2024-07-16,Orange,orange_giga_30j,orange_giga,1Go per day,30720,30,True,False,,
+2024-11-15,Orange,orange_giga_30j,orange_giga,1Go per day,30720,30,True,False,,
+2025-02-15,Orange,orange_giga_30j,orange_giga,1Go per day,30720,30,True,False,,
+2025-06-12,Orange,orange_giga_30j,orange_giga,1Go per day,30720,30,True,False,,
+2025-08-29,Orange,orange_giga_30j,orange_giga,1Go per day,30720,30,True,False,,
+2025-09-06,Orange,orange_giga_30j,orange_giga,1Go per day,30720,30,True,False,,
+2026-01-23,Orange,orange_giga_30j,orange_giga,1Go per day,30720,30,True,False,,
+2026-06-11,Orange,orange_giga_30j,orange_giga,1Go per day,30720,30,True,False,,
+2022-07-07,Orange,orange_giga_7j,orange_giga,5Go per day,35840,7,True,False,,
+2024-03-01,Orange,orange_giga_7j,orange_giga,5Go per day,35840,7,True,False,,
+2024-06-13,Orange,orange_giga_7j,orange_giga,5Go per day,35840,7,True,False,,
+2024-09-10,Orange,orange_giga_7j,orange_giga,5Go per day,35840,7,True,False,,
+2025-01-14,Orange,orange_giga_7j,orange_giga,5Go per day,35840,7,True,False,,
+2025-02-15,Orange,orange_giga_7j,orange_giga,5Go per day,35840,7,True,False,,
+2025-04-24,Orange,orange_giga_7j,orange_giga,5Go per day,35840,7,True,False,,
+2025-08-07,Orange,orange_giga_7j,orange_giga,5Go per day,35840,7,True,False,,
+2025-11-18,Orange,orange_giga_7j,orange_giga,5Go per day,35840,7,True,False,,
+2026-04-21,Orange,orange_giga_7j,orange_giga,5Go per day,35840,7,True,False,,
+2026-07-15,Orange,orange_giga_7j,orange_giga,5Go per day,35840,7,True,False,,
+2015-10-02,Orange,orange_forfaits_2015,orange_2015,forfait 3G Premium,37888,30,False,False,50000,1351
+2022-07-07,Orange,orange_giga_15j,orange_giga,3Go per day,46080,15,True,False,,
+2024-02-24,Orange,orange_giga_15j,orange_giga,3Go per day,46080,15,True,False,,
+2024-06-13,Orange,orange_giga_15j,orange_giga,3Go per day,46080,15,True,False,,
+2024-12-11,Orange,orange_giga_15j,orange_giga,3Go per day,46080,15,True,False,,
+2025-02-15,Orange,orange_giga_15j,orange_giga,3Go per day,46080,15,True,False,,
+2025-04-24,Orange,orange_giga_15j,orange_giga,3Go per day,46080,15,True,False,,
+2025-08-03,Orange,orange_giga_15j,orange_giga,3Go per day,46080,15,True,False,,
+2025-11-19,Orange,orange_giga_15j,orange_giga,3Go per day,46080,15,True,False,,
+2026-03-08,Orange,orange_giga_15j,orange_giga,3Go per day,46080,15,True,False,,
+2026-06-11,Orange,orange_giga_15j,orange_giga,3Go per day,46080,15,True,False,,
+2022-07-07,Orange,orange_giga_15j,orange_giga,4Go per day,61440,15,True,False,,
+2024-02-24,Orange,orange_giga_15j,orange_giga,4Go per day,61440,15,True,False,,
+2024-06-13,Orange,orange_giga_15j,orange_giga,4Go per day,61440,15,True,False,,
+2024-12-11,Orange,orange_giga_15j,orange_giga,4Go per day,61440,15,True,False,,
+2025-02-15,Orange,orange_giga_15j,orange_giga,4Go per day,61440,15,True,False,,
+2025-04-24,Orange,orange_giga_15j,orange_giga,4Go per day,61440,15,True,False,,
+2025-08-03,Orange,orange_giga_15j,orange_giga,4Go per day,61440,15,True,False,,
+2025-11-19,Orange,orange_giga_15j,orange_giga,4Go per day,61440,15,True,False,,
+2026-03-08,Orange,orange_giga_15j,orange_giga,4Go per day,61440,15,True,False,,
+2026-06-11,Orange,orange_giga_15j,orange_giga,4Go per day,61440,15,True,False,,
+2022-07-07,Orange,orange_giga_30j,orange_giga,2Go per day,61440,30,True,False,,
+2024-03-01,Orange,orange_giga_30j,orange_giga,2Go per day,61440,30,True,False,,
+2024-07-16,Orange,orange_giga_30j,orange_giga,2Go per day,61440,30,True,False,,
+2024-11-15,Orange,orange_giga_30j,orange_giga,2Go per day,61440,30,True,False,,
+2025-02-15,Orange,orange_giga_30j,orange_giga,2Go per day,61440,30,True,False,,
+2025-06-12,Orange,orange_giga_30j,orange_giga,2Go per day,61440,30,True,False,,
+2025-08-29,Orange,orange_giga_30j,orange_giga,2Go per day,61440,30,True,False,,
+2025-09-06,Orange,orange_giga_30j,orange_giga,2Go per day,61440,30,True,False,,
+2026-01-23,Orange,orange_giga_30j,orange_giga,2Go per day,61440,30,True,False,,
+2026-06-11,Orange,orange_giga_30j,orange_giga,2Go per day,61440,30,True,False,,
+2022-07-07,Orange,orange_giga_15j,orange_giga,5Go per day,76800,15,True,False,,
+2024-02-24,Orange,orange_giga_15j,orange_giga,5Go per day,76800,15,True,False,,
+2024-06-13,Orange,orange_giga_15j,orange_giga,5Go per day,76800,15,True,False,,
+2024-12-11,Orange,orange_giga_15j,orange_giga,5Go per day,76800,15,True,False,,
+2025-02-15,Orange,orange_giga_15j,orange_giga,5Go per day,76800,15,True,False,,
+2025-04-24,Orange,orange_giga_15j,orange_giga,5Go per day,76800,15,True,False,,
+2025-08-03,Orange,orange_giga_15j,orange_giga,5Go per day,76800,15,True,False,,
+2025-11-19,Orange,orange_giga_15j,orange_giga,5Go per day,76800,15,True,False,,
+2026-03-08,Orange,orange_giga_15j,orange_giga,5Go per day,76800,15,True,False,,
+2026-06-11,Orange,orange_giga_15j,orange_giga,5Go per day,76800,15,True,False,,
+2022-07-07,Orange,orange_giga_30j,orange_giga,3Go per day,92160,30,True,False,,
+2024-03-01,Orange,orange_giga_30j,orange_giga,3Go per day,92160,30,True,False,,
+2024-07-16,Orange,orange_giga_30j,orange_giga,3Go per day,92160,30,True,False,,
+2024-11-15,Orange,orange_giga_30j,orange_giga,3Go per day,92160,30,True,False,,
+2025-02-15,Orange,orange_giga_30j,orange_giga,3Go per day,92160,30,True,False,,
+2025-06-12,Orange,orange_giga_30j,orange_giga,3Go per day,92160,30,True,False,,
+2025-08-29,Orange,orange_giga_30j,orange_giga,3Go per day,92160,30,True,False,,
+2025-09-06,Orange,orange_giga_30j,orange_giga,3Go per day,92160,30,True,False,,
+2026-01-23,Orange,orange_giga_30j,orange_giga,3Go per day,92160,30,True,False,,
+2026-06-11,Orange,orange_giga_30j,orange_giga,3Go per day,92160,30,True,False,,
+2022-07-07,Orange,orange_giga_30j,orange_giga,4Go per day,122880,30,True,False,,
+2024-03-01,Orange,orange_giga_30j,orange_giga,4Go per day,122880,30,True,False,,
+2024-07-16,Orange,orange_giga_30j,orange_giga,4Go per day,122880,30,True,False,,
+2024-11-15,Orange,orange_giga_30j,orange_giga,4Go per day,122880,30,True,False,,
+2025-02-15,Orange,orange_giga_30j,orange_giga,4Go per day,122880,30,True,False,,
+2025-06-12,Orange,orange_giga_30j,orange_giga,4Go per day,122880,30,True,False,,
+2025-08-29,Orange,orange_giga_30j,orange_giga,4Go per day,122880,30,True,False,,
+2025-09-06,Orange,orange_giga_30j,orange_giga,4Go per day,122880,30,True,False,,
+2026-01-23,Orange,orange_giga_30j,orange_giga,4Go per day,122880,30,True,False,,
+2026-06-11,Orange,orange_giga_30j,orange_giga,4Go per day,122880,30,True,False,,
+2022-07-07,Orange,orange_giga_30j,orange_giga,5Go per day,153600,30,True,False,,
+2024-03-01,Orange,orange_giga_30j,orange_giga,5Go per day,153600,30,True,False,,
+2024-07-16,Orange,orange_giga_30j,orange_giga,5Go per day,153600,30,True,False,,
+2024-11-15,Orange,orange_giga_30j,orange_giga,5Go per day,153600,30,True,False,,
+2025-02-15,Orange,orange_giga_30j,orange_giga,5Go per day,153600,30,True,False,,
+2025-06-12,Orange,orange_giga_30j,orange_giga,5Go per day,153600,30,True,False,,
+2025-08-29,Orange,orange_giga_30j,orange_giga,5Go per day,153600,30,True,False,,
+2025-09-06,Orange,orange_giga_30j,orange_giga,5Go per day,153600,30,True,False,,
+2026-01-23,Orange,orange_giga_30j,orange_giga,5Go per day,153600,30,True,False,,
+2026-06-11,Orange,orange_giga_30j,orange_giga,5Go per day,153600,30,True,False,,

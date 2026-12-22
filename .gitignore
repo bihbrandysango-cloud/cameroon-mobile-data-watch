@@ -1,0 +1,27 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+*.duckdb
+*.duckdb.wal
+data/raw/*.log
+
+# Third-party raw files: not ours to republish; the fetch scripts download them again
+data/raw/wayback/*/
+data/raw/reviews/
+data/raw/tariffs/
+data/raw/benchmarks/
+data/raw/_mtn_page.html
+# Review text (no names, but still other people's words): keep only the monthly counts
+data/clean/reviews_tagged.csv
+# Local tool folders
+.claude/
+.pytest_cache/
+# Private working notes
+notes/new-session-brief.md
+data/raw/official/
+evidence/
+notes/experiment_plan.md
+notes/experiment_log.csv
+data/clean/cable_price_per_gb.csv
+data/clean/itu_mobile_data_baskets.csv

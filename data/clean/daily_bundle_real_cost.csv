@@ -1,0 +1,48 @@
+operator,bundle,price_fcfa,advertised_fcfa_per_gb,real_fcfa_per_gb_at_300mb_day,real_fcfa_per_gb_at_500mb_day,real_fcfa_per_gb_at_1024mb_day
+MTN,10000F = 30Gb (1Gb/D),10000,333,1138,683,333
+MTN,1Gb/D for 3 days,1200,400,1365,819,400
+MTN,2Gb/D for 3 days,2550,425,2901,1741,850
+MTN,3Gb/D for 3 days,4000,444,4551,2731,1333
+MTN,4Gb/D for 3 days,5450,454,6201,3721,1817
+MTN,5Gb/D for 3 days,6900,460,7851,4710,2300
+MTN,300Mb/D for 7 days,950,463,463,463,463
+MTN,600Mb/D for 7 days,1900,463,926,556,463
+MTN,1Gb/D for 7 days,2700,386,1317,790,386
+MTN,2Gb/D for 7 days,5750,411,2804,1682,821
+MTN,3Gb/D for 7 days,8800,419,4291,2575,1257
+MTN,4Gb/D for 7 days,12000,429,5851,3511,1714
+MTN,5Gb/D for 7 days,15200,434,7412,4447,2171
+MTN,300Mb/D for 15 days,1900,432,432,432,432
+MTN,600Mb/D for 15 days,3750,427,853,512,427
+MTN,1Gb/D for 15 days,5250,350,1195,717,350
+MTN,2Gb/D for 15 days,11250,375,2560,1536,750
+MTN,3Gb/D for 15 days,17350,386,3948,2369,1157
+MTN,4Gb/D for 15 days,25000,417,5689,3413,1667
+MTN,5Gb/D for 15 days,32250,430,7339,4403,2150
+MTN,300Mb/D for 30 days,3750,427,427,427,427
+MTN,600Mb/D for 30 days,7500,427,853,512,427
+MTN,1Gb/D for 30 days,10000,333,1138,683,333
+MTN,2Gb/D for 30 days,21000,350,2389,1434,700
+MTN,3Gb/D for 30 days,34500,383,3925,2355,1150
+MTN,4Gb/D for 30 days,49500,412,5632,3379,1650
+MTN,5Gb/D for 30 days,63500,423,7225,4335,2117
+Orange,1 Go Quotidien per day for 30 days,10000,333,1138,683,333
+Orange,1 Go per day for 3 days,1200,400,1365,819,400
+Orange,2 Go per day for 3 days,2550,425,2901,1741,850
+Orange,3 Go per day for 3 days,4050,450,4608,2765,1350
+Orange,4 Go per day for 3 days,5400,450,6144,3686,1800
+Orange,5 Go per day for 3 days,6750,450,7680,4608,2250
+Orange,1 Go per day for 7 days,2650,379,1292,775,379
+Orange,2 Go per day for 7 days,5600,400,2731,1638,800
+Orange,3 Go per day for 7 days,8950,426,4364,2619,1279
+Orange,4 Go per day for 7 days,12300,439,5998,3599,1757
+Orange,5 Go per day for 7 days,15400,440,7509,4506,2200
+Orange,1 Go per day for 15 days,5250,350,1195,717,350
+Orange,2 Go per day for 15 days,11250,375,2560,1536,750
+Orange,3 Go per day for 15 days,18000,400,4096,2458,1200
+Orange,4 Go per day for 15 days,25800,430,5871,3523,1720
+Orange,5 Go per day for 15 days,32250,430,7339,4403,2150
+Orange,1 Go per day for 30 days,10000,333,1138,683,333
+Orange,2 Go per day for 30 days,21500,358,2446,1468,717
+Orange,3 Go per day for 30 days,34450,383,3920,2352,1148
+Orange,4 Go per day for 30 days,50400,420,5734,3441,1680

@@ -1,0 +1,79 @@
+operator,family,bundle,price_fcfa,validity_days,volume_is_daily,total_mb,fcfa_per_gb,note,captured
+MTN,Classic,100F = 100Mb/24H,100,1,False,100,1024,,2026-11-06
+MTN,Classic,125F = 150Mb/24H,125,1,False,150,853,,2026-11-06
+MTN,Classic,250F = 250Mb/24H,250,1,False,250,1024,,2026-11-06
+MTN,Classic,500F = 600Mb/24H,500,1,False,600,853,,2026-11-06
+MTN,Classic,1000F = 2Gob24H,1000,1,False,2048,500,,2026-11-06
+MTN,Classic,300F = 350Mb/ 3D,300,3,False,350,878,,2026-11-06
+MTN,Classic,600F = 800Mb/ 3D,600,3,False,800,768,,2026-11-06
+MTN,Classic,200F = 2Gb/00H-06H,200,1,False,2048,100,"night only, 00h-06h",2026-11-06
+MTN,Classic,700F = 200Mb/7D,700,7,False,200,3584,,2026-11-06
+MTN,Classic,1000F = 750Mb/7D,1000,7,False,750,1365,,2026-11-06
+MTN,Classic,3000F = 3Gb/7D,3000,7,False,3072,1000,,2026-11-06
+MTN,Classic,850F = 250Mb/ 30D,850,30,False,250,3482,,2026-11-06
+MTN,Classic,2000F = 1.2Gb/ 30D,2000,30,False,1229,1667,,2026-11-06
+MTN,Classic,4000F = 3Gb/ 30D,4000,30,False,3072,1333,,2026-11-06
+MTN,Classic,8000F = 9.2Gb/30D,8000,30,False,9421,870,,2026-11-06
+MTN,Classic,10000F = 30Gb (1Gb/D),10000,30,False,30720,333,,2026-11-06
+MTN,Classic,19500F = 20Gb/30D,19500,30,False,20480,975,,2026-11-06
+MTN,Classic,25500F = 45Gb/30D,25500,30,False,46080,567,,2026-11-06
+MTN,Classic,32500F = 50Gb/30D,32500,30,False,51200,650,,2026-11-06
+MTN,Classic,40000F = 75Gb/30D,40000,30,False,76800,533,,2026-11-06
+MTN,Giga Surf 3D,1Gb/D for 3 days,1200,3,True,3072,400,,2026-11-06
+MTN,Giga Surf 3D,2Gb/D for 3 days,2550,3,True,6144,425,,2026-11-06
+MTN,Giga Surf 3D,3Gb/D for 3 days,4000,3,True,9216,444,,2026-11-06
+MTN,Giga Surf 3D,4Gb/D for 3 days,5450,3,True,12288,454,,2026-11-06
+MTN,Giga Surf 3D,5Gb/D for 3 days,6900,3,True,15360,460,,2026-11-06
+MTN,Giga Surf 7D,300Mb/D for 7 days,950,7,True,2100,463,,2026-11-06
+MTN,Giga Surf 7D,600Mb/D for 7 days,1900,7,True,4200,463,,2026-11-06
+MTN,Giga Surf 7D,1Gb/D for 7 days,2700,7,True,7168,386,,2026-11-06
+MTN,Giga Surf 7D,2Gb/D for 7 days,5750,7,True,14336,411,,2026-11-06
+MTN,Giga Surf 7D,3Gb/D for 7 days,8800,7,True,21504,419,,2026-11-06
+MTN,Giga Surf 7D,4Gb/D for 7 days,12000,7,True,28672,429,,2026-11-06
+MTN,Giga Surf 7D,5Gb/D for 7 days,15200,7,True,35840,434,,2026-11-06
+MTN,Giga Surf 15D,300Mb/D for 15 days,1900,15,True,4500,432,,2026-11-06
+MTN,Giga Surf 15D,600Mb/D for 15 days,3750,15,True,9000,427,,2026-11-06
+MTN,Giga Surf 15D,1Gb/D for 15 days,5250,15,True,15360,350,,2026-11-06
+MTN,Giga Surf 15D,2Gb/D for 15 days,11250,15,True,30720,375,,2026-11-06
+MTN,Giga Surf 15D,3Gb/D for 15 days,17350,15,True,46080,386,,2026-11-06
+MTN,Giga Surf 15D,4Gb/D for 15 days,25000,15,True,61440,417,,2026-11-06
+MTN,Giga Surf 15D,5Gb/D for 15 days,32250,15,True,76800,430,,2026-11-06
+MTN,Giga Surf 30D,300Mb/D for 30 days,3750,30,True,9000,427,,2026-11-06
+MTN,Giga Surf 30D,600Mb/D for 30 days,7500,30,True,18000,427,,2026-11-06
+MTN,Giga Surf 30D,1Gb/D for 30 days,10000,30,True,30720,333,,2026-11-06
+MTN,Giga Surf 30D,2Gb/D for 30 days,21000,30,True,61440,350,,2026-11-06
+MTN,Giga Surf 30D,3Gb/D for 30 days,34500,30,True,92160,383,,2026-11-06
+MTN,Giga Surf 30D,4Gb/D for 30 days,49500,30,True,122880,412,,2026-11-06
+MTN,Giga Surf 30D,5Gb/D for 30 days,63500,30,True,153600,423,,2026-11-06
+Orange,Internet 24h,100 Mo,100,1,False,100,1024,,2026-11-06
+Orange,Internet 24h,250 Mo,250,1,False,250,1024,,2026-11-06
+Orange,Internet 24h,600 Mo,500,1,False,600,853,,2026-11-06
+Orange,Internet 24h,2 Go,1000,1,False,2048,500,,2026-11-06
+Orange,Internet 3 jours,350 Mo,350,3,False,350,1024,,2026-11-06
+Orange,Internet 3 jours,500 Mo,500,3,False,500,1024,,2026-11-06
+Orange,Internet mois,1200 Mo,2000,30,False,1200,1707,,2026-11-06
+Orange,Internet mois,3 Go Nuit,2040,30,False,3072,680,night only,2026-11-06
+Orange,Internet mois,3 Go,4000,30,False,3072,1333,,2026-11-06
+Orange,Internet mois,1 Go Quotidien per day for 30 days,10000,30,True,30720,333,,2026-11-06
+Orange,Internet mois,"9,2 Go",8000,30,False,9421,870,,2026-11-06
+Orange,Giga Data 3j,1 Go per day for 3 days,1200,3,True,3072,400,,2026-11-06
+Orange,Giga Data 3j,2 Go per day for 3 days,2550,3,True,6144,425,,2026-11-06
+Orange,Giga Data 3j,3 Go per day for 3 days,4050,3,True,9216,450,,2026-11-06
+Orange,Giga Data 3j,4 Go per day for 3 days,5400,3,True,12288,450,,2026-11-06
+Orange,Giga Data 3j,5 Go per day for 3 days,6750,3,True,15360,450,,2026-11-06
+Orange,Giga Data 7j,1 Go per day for 7 days,2650,7,True,7168,379,,2026-11-06
+Orange,Giga Data 7j,2 Go per day for 7 days,5600,7,True,14336,400,,2026-11-06
+Orange,Giga Data 7j,3 Go per day for 7 days,8950,7,True,21504,426,,2026-11-06
+Orange,Giga Data 7j,4 Go per day for 7 days,12300,7,True,28672,439,,2026-11-06
+Orange,Giga Data 7j,5 Go per day for 7 days,15400,7,True,35840,440,,2026-11-06
+Orange,Giga Data 15j,1 Go per day for 15 days,5250,15,True,15360,350,,2026-11-06
+Orange,Giga Data 15j,2 Go per day for 15 days,11250,15,True,30720,375,,2026-11-06
+Orange,Giga Data 15j,3 Go per day for 15 days,18000,15,True,46080,400,,2026-11-06
+Orange,Giga Data 15j,4 Go per day for 15 days,25800,15,True,61440,430,,2026-11-06
+Orange,Giga Data 15j,5 Go per day for 15 days,32250,15,True,76800,430,,2026-11-06
+Orange,Giga Data 30j,1 Go per day for 30 days,10000,30,True,30720,333,,2026-11-06
+Orange,Giga Data 30j,2 Go per day for 30 days,21500,30,True,61440,358,,2026-11-06
+Orange,Giga Data 30j,3 Go per day for 30 days,34450,30,True,92160,383,,2026-11-06
+Orange,Giga Data 30j,4 Go per day for 30 days,50400,30,True,122880,420,,2026-11-06
+Orange,Giga Data 30j,5 Go per day for 30 days,32250,30,True,153600,215,price looks wrong: same as 15-day 5 Go and cheaper than 4 Go/30 days,2026-11-06
+Orange,Giga Night,2 Go,200,1,False,2048,100,"night only, 23h59-06h, My Orange app only",2026-11-06
