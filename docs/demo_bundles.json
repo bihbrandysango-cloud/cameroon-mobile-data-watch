@@ -1,0 +1,582 @@
+{
+ "snapshot": "2026-11-06",
+ "avg_monthly_income": 87000,
+ "bundles": [
+  {
+   "op": "MTN",
+   "name": "100F = 100Mb/24H",
+   "price": 100,
+   "days": 1,
+   "daily": false,
+   "mb": 100
+  },
+  {
+   "op": "MTN",
+   "name": "125F = 150Mb/24H",
+   "price": 125,
+   "days": 1,
+   "daily": false,
+   "mb": 150
+  },
+  {
+   "op": "MTN",
+   "name": "250F = 250Mb/24H",
+   "price": 250,
+   "days": 1,
+   "daily": false,
+   "mb": 250
+  },
+  {
+   "op": "MTN",
+   "name": "500F = 600Mb/24H",
+   "price": 500,
+   "days": 1,
+   "daily": false,
+   "mb": 600
+  },
+  {
+   "op": "MTN",
+   "name": "1000F = 2Gob24H",
+   "price": 1000,
+   "days": 1,
+   "daily": false,
+   "mb": 2048
+  },
+  {
+   "op": "MTN",
+   "name": "300F = 350Mb/ 3D",
+   "price": 300,
+   "days": 3,
+   "daily": false,
+   "mb": 350
+  },
+  {
+   "op": "MTN",
+   "name": "600F = 800Mb/ 3D",
+   "price": 600,
+   "days": 3,
+   "daily": false,
+   "mb": 800
+  },
+  {
+   "op": "MTN",
+   "name": "700F = 200Mb/7D",
+   "price": 700,
+   "days": 7,
+   "daily": false,
+   "mb": 200
+  },
+  {
+   "op": "MTN",
+   "name": "1000F = 750Mb/7D",
+   "price": 1000,
+   "days": 7,
+   "daily": false,
+   "mb": 750
+  },
+  {
+   "op": "MTN",
+   "name": "3000F = 3Gb/7D",
+   "price": 3000,
+   "days": 7,
+   "daily": false,
+   "mb": 3072
+  },
+  {
+   "op": "MTN",
+   "name": "850F = 250Mb/ 30D",
+   "price": 850,
+   "days": 30,
+   "daily": false,
+   "mb": 250
+  },
+  {
+   "op": "MTN",
+   "name": "2000F = 1.2Gb/ 30D",
+   "price": 2000,
+   "days": 30,
+   "daily": false,
+   "mb": 1229
+  },
+  {
+   "op": "MTN",
+   "name": "4000F = 3Gb/ 30D",
+   "price": 4000,
+   "days": 30,
+   "daily": false,
+   "mb": 3072
+  },
+  {
+   "op": "MTN",
+   "name": "8000F = 9.2Gb/30D",
+   "price": 8000,
+   "days": 30,
+   "daily": false,
+   "mb": 9421
+  },
+  {
+   "op": "MTN",
+   "name": "10000F = 30Gb (1Gb/D)",
+   "price": 10000,
+   "days": 30,
+   "daily": true,
+   "mb": 1024
+  },
+  {
+   "op": "MTN",
+   "name": "19500F = 20Gb/30D",
+   "price": 19500,
+   "days": 30,
+   "daily": false,
+   "mb": 20480
+  },
+  {
+   "op": "MTN",
+   "name": "25500F = 45Gb/30D",
+   "price": 25500,
+   "days": 30,
+   "daily": false,
+   "mb": 46080
+  },
+  {
+   "op": "MTN",
+   "name": "32500F = 50Gb/30D",
+   "price": 32500,
+   "days": 30,
+   "daily": false,
+   "mb": 51200
+  },
+  {
+   "op": "MTN",
+   "name": "40000F = 75Gb/30D",
+   "price": 40000,
+   "days": 30,
+   "daily": false,
+   "mb": 76800
+  },
+  {
+   "op": "MTN",
+   "name": "1Gb/D for 3 days",
+   "price": 1200,
+   "days": 3,
+   "daily": true,
+   "mb": 1024
+  },
+  {
+   "op": "MTN",
+   "name": "2Gb/D for 3 days",
+   "price": 2550,
+   "days": 3,
+   "daily": true,
+   "mb": 2048
+  },
+  {
+   "op": "MTN",
+   "name": "3Gb/D for 3 days",
+   "price": 4000,
+   "days": 3,
+   "daily": true,
+   "mb": 3072
+  },
+  {
+   "op": "MTN",
+   "name": "4Gb/D for 3 days",
+   "price": 5450,
+   "days": 3,
+   "daily": true,
+   "mb": 4096
+  },
+  {
+   "op": "MTN",
+   "name": "5Gb/D for 3 days",
+   "price": 6900,
+   "days": 3,
+   "daily": true,
+   "mb": 5120
+  },
+  {
+   "op": "MTN",
+   "name": "300Mb/D for 7 days",
+   "price": 950,
+   "days": 7,
+   "daily": true,
+   "mb": 300
+  },
+  {
+   "op": "MTN",
+   "name": "600Mb/D for 7 days",
+   "price": 1900,
+   "days": 7,
+   "daily": true,
+   "mb": 600
+  },
+  {
+   "op": "MTN",
+   "name": "1Gb/D for 7 days",
+   "price": 2700,
+   "days": 7,
+   "daily": true,
+   "mb": 1024
+  },
+  {
+   "op": "MTN",
+   "name": "2Gb/D for 7 days",
+   "price": 5750,
+   "days": 7,
+   "daily": true,
+   "mb": 2048
+  },
+  {
+   "op": "MTN",
+   "name": "3Gb/D for 7 days",
+   "price": 8800,
+   "days": 7,
+   "daily": true,
+   "mb": 3072
+  },
+  {
+   "op": "MTN",
+   "name": "4Gb/D for 7 days",
+   "price": 12000,
+   "days": 7,
+   "daily": true,
+   "mb": 4096
+  },
+  {
+   "op": "MTN",
+   "name": "5Gb/D for 7 days",
+   "price": 15200,
+   "days": 7,
+   "daily": true,
+   "mb": 5120
+  },
+  {
+   "op": "MTN",
+   "name": "300Mb/D for 15 days",
+   "price": 1900,
+   "days": 15,
+   "daily": true,
+   "mb": 300
+  },
+  {
+   "op": "MTN",
+   "name": "600Mb/D for 15 days",
+   "price": 3750,
+   "days": 15,
+   "daily": true,
+   "mb": 600
+  },
+  {
+   "op": "MTN",
+   "name": "1Gb/D for 15 days",
+   "price": 5250,
+   "days": 15,
+   "daily": true,
+   "mb": 1024
+  },
+  {
+   "op": "MTN",
+   "name": "2Gb/D for 15 days",
+   "price": 11250,
+   "days": 15,
+   "daily": true,
+   "mb": 2048
+  },
+  {
+   "op": "MTN",
+   "name": "3Gb/D for 15 days",
+   "price": 17350,
+   "days": 15,
+   "daily": true,
+   "mb": 3072
+  },
+  {
+   "op": "MTN",
+   "name": "4Gb/D for 15 days",
+   "price": 25000,
+   "days": 15,
+   "daily": true,
+   "mb": 4096
+  },
+  {
+   "op": "MTN",
+   "name": "5Gb/D for 15 days",
+   "price": 32250,
+   "days": 15,
+   "daily": true,
+   "mb": 5120
+  },
+  {
+   "op": "MTN",
+   "name": "300Mb/D for 30 days",
+   "price": 3750,
+   "days": 30,
+   "daily": true,
+   "mb": 300
+  },
+  {
+   "op": "MTN",
+   "name": "600Mb/D for 30 days",
+   "price": 7500,
+   "days": 30,
+   "daily": true,
+   "mb": 600
+  },
+  {
+   "op": "MTN",
+   "name": "2Gb/D for 30 days",
+   "price": 21000,
+   "days": 30,
+   "daily": true,
+   "mb": 2048
+  },
+  {
+   "op": "MTN",
+   "name": "3Gb/D for 30 days",
+   "price": 34500,
+   "days": 30,
+   "daily": true,
+   "mb": 3072
+  },
+  {
+   "op": "MTN",
+   "name": "4Gb/D for 30 days",
+   "price": 49500,
+   "days": 30,
+   "daily": true,
+   "mb": 4096
+  },
+  {
+   "op": "MTN",
+   "name": "5Gb/D for 30 days",
+   "price": 63500,
+   "days": 30,
+   "daily": true,
+   "mb": 5120
+  },
+  {
+   "op": "Orange",
+   "name": "100 Mo",
+   "price": 100,
+   "days": 1,
+   "daily": false,
+   "mb": 100
+  },
+  {
+   "op": "Orange",
+   "name": "250 Mo",
+   "price": 250,
+   "days": 1,
+   "daily": false,
+   "mb": 250
+  },
+  {
+   "op": "Orange",
+   "name": "600 Mo",
+   "price": 500,
+   "days": 1,
+   "daily": false,
+   "mb": 600
+  },
+  {
+   "op": "Orange",
+   "name": "2 Go",
+   "price": 1000,
+   "days": 1,
+   "daily": false,
+   "mb": 2048
+  },
+  {
+   "op": "Orange",
+   "name": "350 Mo",
+   "price": 350,
+   "days": 3,
+   "daily": false,
+   "mb": 350
+  },
+  {
+   "op": "Orange",
+   "name": "500 Mo",
+   "price": 500,
+   "days": 3,
+   "daily": false,
+   "mb": 500
+  },
+  {
+   "op": "Orange",
+   "name": "1200 Mo",
+   "price": 2000,
+   "days": 30,
+   "daily": false,
+   "mb": 1200
+  },
+  {
+   "op": "Orange",
+   "name": "3 Go",
+   "price": 4000,
+   "days": 30,
+   "daily": false,
+   "mb": 3072
+  },
+  {
+   "op": "Orange",
+   "name": "1 Go Quotidien per day for 30 days",
+   "price": 10000,
+   "days": 30,
+   "daily": true,
+   "mb": 1024
+  },
+  {
+   "op": "Orange",
+   "name": "9,2 Go",
+   "price": 8000,
+   "days": 30,
+   "daily": false,
+   "mb": 9421
+  },
+  {
+   "op": "Orange",
+   "name": "1 Go per day for 3 days",
+   "price": 1200,
+   "days": 3,
+   "daily": true,
+   "mb": 1024
+  },
+  {
+   "op": "Orange",
+   "name": "2 Go per day for 3 days",
+   "price": 2550,
+   "days": 3,
+   "daily": true,
+   "mb": 2048
+  },
+  {
+   "op": "Orange",
+   "name": "3 Go per day for 3 days",
+   "price": 4050,
+   "days": 3,
+   "daily": true,
+   "mb": 3072
+  },
+  {
+   "op": "Orange",
+   "name": "4 Go per day for 3 days",
+   "price": 5400,
+   "days": 3,
+   "daily": true,
+   "mb": 4096
+  },
+  {
+   "op": "Orange",
+   "name": "5 Go per day for 3 days",
+   "price": 6750,
+   "days": 3,
+   "daily": true,
+   "mb": 5120
+  },
+  {
+   "op": "Orange",
+   "name": "1 Go per day for 7 days",
+   "price": 2650,
+   "days": 7,
+   "daily": true,
+   "mb": 1024
+  },
+  {
+   "op": "Orange",
+   "name": "2 Go per day for 7 days",
+   "price": 5600,
+   "days": 7,
+   "daily": true,
+   "mb": 2048
+  },
+  {
+   "op": "Orange",
+   "name": "3 Go per day for 7 days",
+   "price": 8950,
+   "days": 7,
+   "daily": true,
+   "mb": 3072
+  },
+  {
+   "op": "Orange",
+   "name": "4 Go per day for 7 days",
+   "price": 12300,
+   "days": 7,
+   "daily": true,
+   "mb": 4096
+  },
+  {
+   "op": "Orange",
+   "name": "5 Go per day for 7 days",
+   "price": 15400,
+   "days": 7,
+   "daily": true,
+   "mb": 5120
+  },
+  {
+   "op": "Orange",
+   "name": "1 Go per day for 15 days",
+   "price": 5250,
+   "days": 15,
+   "daily": true,
+   "mb": 1024
+  },
+  {
+   "op": "Orange",
+   "name": "2 Go per day for 15 days",
+   "price": 11250,
+   "days": 15,
+   "daily": true,
+   "mb": 2048
+  },
+  {
+   "op": "Orange",
+   "name": "3 Go per day for 15 days",
+   "price": 18000,
+   "days": 15,
+   "daily": true,
+   "mb": 3072
+  },
+  {
+   "op": "Orange",
+   "name": "4 Go per day for 15 days",
+   "price": 25800,
+   "days": 15,
+   "daily": true,
+   "mb": 4096
+  },
+  {
+   "op": "Orange",
+   "name": "5 Go per day for 15 days",
+   "price": 32250,
+   "days": 15,
+   "daily": true,
+   "mb": 5120
+  },
+  {
+   "op": "Orange",
+   "name": "2 Go per day for 30 days",
+   "price": 21500,
+   "days": 30,
+   "daily": true,
+   "mb": 2048
+  },
+  {
+   "op": "Orange",
+   "name": "3 Go per day for 30 days",
+   "price": 34450,
+   "days": 30,
+   "daily": true,
+   "mb": 3072
+  },
+  {
+   "op": "Orange",
+   "name": "4 Go per day for 30 days",
+   "price": 50400,
+   "days": 30,
+   "daily": true,
+   "mb": 4096
+  }
+ ]
+}

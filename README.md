@@ -2,6 +2,8 @@
 
 Is mobile data in Cameroon worth what people pay for it? On 30 October 2026, customers boycotted MTN and Orange over bundles they say cost too much and run out too fast. This project tests that complaint with public data up to November 2026: bundle price snapshots from 2018 to 2026 (with gaps, see Limits), the UN affordability benchmark, 19 quarters of speed tests and 24,137 app reviews.
 
+Live demo: [data bill checker](https://bihbrandysango-cloud.github.io/projects/mobile-data-watch/demo.html) · Story page: [bihbrandysango-cloud.github.io/projects/mobile-data-watch](https://bihbrandysango-cloud.github.io/projects/mobile-data-watch/)
+
 Status: analysis done (23 Dec 2026), using public data only: operator websites, the regulator's tariff lists and reports, Ookla, nPerf, ITU and Google Play.
 
 ## The short answer
@@ -95,6 +97,9 @@ python -m venv .venv
 
 # charts (chart 4 needs the raw reviews from fetch_reviews.py)
 .venv/Scripts/python src/make_charts.py
+
+# bundle list for the website demo
+.venv/Scripts/python src/export_demo_data.py
 ```
 
 Archived operator pages, raw reviews, the official PDFs and the full ITU and Cable.co.uk tables are left out of the repo: they belong to their owners, and the scripts above download them again. The repo keeps the clean tables, the Ookla extract and the region boundaries. Sources and caveats in detail: [notes/data_sources.md](notes/data_sources.md).
